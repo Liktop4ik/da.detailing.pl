@@ -1,4 +1,4 @@
-import { Star, MapPin, ArrowRight, ShieldCheck, Clock, Droplets } from 'lucide-react';
+import { MapPin, ShieldCheck, Clock, Droplets, Phone } from 'lucide-react';
 import { useTranslation } from '@/i18n/TranslationContext';
 
 const HERO_IMG =
@@ -35,30 +35,36 @@ export default function Hero() {
           </p>
 
           <div className="mt-8 flex flex-wrap items-center gap-3">
-            <a href="#book" className="btn-primary">
-              {t('hero.bookNow')} <ArrowRight className="h-4 w-4" />
-            </a>
             <a href="#services" className="btn-ghost">
               {t('hero.viewPricing')}
             </a>
           </div>
 
-          {/* Trust row */}
-          <div className="mt-10 flex flex-wrap items-center gap-x-8 gap-y-4">
-            <div className="flex items-center gap-2">
-              <div className="flex">
-                {Array.from({ length: 5 }).map((_, i) => (
-                  <Star key={i} className="h-4 w-4 fill-brand-400 text-brand-400" />
-                ))}
-              </div>
-              <span className="text-sm text-slate-300">
-                <span className="font-semibold text-white">{t('hero.reviews')}</span>
-              </span>
-            </div>
-            <div className="flex items-center gap-2 text-sm text-slate-300">
-              <ShieldCheck className="h-4 w-4 text-accent-400" />
-              {t('hero.insured')}
-            </div>
+          <div className="mt-8 flex max-w-md items-start gap-3 rounded-2xl border border-brand-400/30 bg-brand-500/10 p-4">
+            <Phone className="mt-0.5 h-4 w-4 shrink-0 text-brand-300" />
+            <p className="text-sm leading-relaxed text-slate-200">
+              {t('hero.bookingNotice')}{' '}
+              <a
+                href="tel:+48579254800"
+                className="font-semibold text-brand-300 transition-colors hover:text-brand-200"
+              >
+                +48 579 254 800
+              </a>{' '}
+              {t('hero.orInstagram')}{' '}
+              <a
+                href="https://www.instagram.com/da.detailing.zg/?hl=uk"
+                target="_blank"
+                rel="noreferrer"
+                className="font-semibold text-brand-300 transition-colors hover:text-brand-200"
+              >
+                da.detailing.zg
+              </a>
+            </p>
+          </div>
+
+          <div className="mt-8 flex items-center gap-2 text-sm text-slate-300">
+            <ShieldCheck className="h-4 w-4 text-accent-400" />
+            {t('hero.insured')}
           </div>
         </div>
 

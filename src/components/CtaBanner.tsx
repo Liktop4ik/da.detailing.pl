@@ -1,4 +1,4 @@
-import { ArrowRight, Wind } from 'lucide-react';
+import { Phone, Wind } from 'lucide-react';
 import { useTranslation } from '@/i18n/TranslationContext';
 
 const IMG =
@@ -29,8 +29,8 @@ export default function CtaBanner() {
             </h2>
             <p className="mt-4 max-w-md text-slate-300">{t('cta.subtitle')}</p>
             <div className="mt-8 flex flex-wrap gap-3">
-              <a href="#book" className="btn-primary">
-                {t('cta.bookNow')} <ArrowRight className="h-4 w-4" />
+              <a href="tel:+48579254800" className="btn-primary">
+                <Phone className="h-4 w-4" /> {t('cta.callNow')}
               </a>
               <a href="#membership" className="btn-ghost">
                 {t('cta.viewMembership')}

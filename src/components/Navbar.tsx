@@ -18,7 +18,6 @@ export default function Navbar() {
   const links = [
     { label: t('nav.pricing'), href: '#services' },
     { label: t('nav.membership'), href: '#membership' },
-    { label: t('nav.repairs'), href: '#repairs' },
     { label: t('nav.about'), href: '#why' },
     { label: t('nav.locations'), href: '#locations' },
     { label: t('nav.support'), href: '#faq' },

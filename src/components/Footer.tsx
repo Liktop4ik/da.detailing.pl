@@ -1,4 +1,4 @@
-import { Sparkles, Instagram, Twitter, Facebook, MapPin, Phone, Mail } from 'lucide-react';
+import { Sparkles, Instagram, MapPin, Phone, Mail } from 'lucide-react';
 import { useTranslation } from '@/i18n/TranslationContext';
 
 export default function Footer() {
@@ -26,7 +26,6 @@ export default function Footer() {
     t('footer.signUp'),
     t('footer.membership'),
     t('footer.pricing'),
-    t('footer.repairs'),
   ];
 
   const cols = [
@@ -53,16 +52,15 @@ export default function Footer() {
               {t('brand.tagline')}
             </p>
             <div className="mt-6 flex gap-3">
-              {[Instagram, Twitter, Facebook].map((Icon, i) => (
-                <a
-                  key={i}
-                  href="#top"
-                  className="grid h-10 w-10 place-items-center rounded-xl border border-white/10 text-slate-300 transition-all hover:border-brand-400/50 hover:text-white"
-                  aria-label="Social link"
-                >
-                  <Icon className="h-4 w-4" />
-                </a>
-              ))}
+              <a
+                href="https://www.instagram.com/da.detailing.zg/?hl=uk"
+                target="_blank"
+                rel="noreferrer"
+                className="grid h-10 w-10 place-items-center rounded-xl border border-white/10 text-slate-300 transition-all hover:border-brand-400/50 hover:text-white"
+                aria-label="Instagram"
+              >
+                <Instagram className="h-4 w-4" />
+              </a>
             </div>
           </div>
 
@@ -89,10 +87,10 @@ export default function Footer() {
             <span className="flex items-center gap-2">
               <MapPin className="h-4 w-4 text-brand-400" /> {t('footer.location')}
             </span>
-            <a href="tel:+18552101337" className="flex items-center gap-2 hover:text-white">
+            <a href="tel:+48579254800" className="flex items-center gap-2 hover:text-white">
               <Phone className="h-4 w-4 text-brand-400" /> {t('footer.phone')}
             </a>
-            <a href="mailto:support@da.detailing" className="flex items-center gap-2 hover:text-white">
+            <a href="mailto:da.detailing.zg@gmail.com" className="flex items-center gap-2 hover:text-white">
               <Mail className="h-4 w-4 text-brand-400" /> {t('footer.email')}
             </a>
           </div>

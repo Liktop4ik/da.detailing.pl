@@ -18,29 +18,16 @@
     "title": "The car detail",
     "titleAccent": "that comes to you",
     "subtitle": "Professional hand wash and detailing at your home or office. Vetted, insured detailers arrive fully equipped — you just pick the time and place.",
-    "bookNow": "Book now",
     "viewPricing": "View pricing",
-    "reviews": "10,000+ 5-star reviews since 2015",
+    "bookingNotice": "Bookings can be made by phone",
+    "orInstagram": "or via Instagram:",
     "insured": "Insured & vetted detailers",
     "waterless": "Waterless option available",
     "detailers": "150+ detailers on the road"
   },
-  "marquee": {
-    "reviews": "10,000+ 5-star reviews",
-    "vetted": "Vetted & insured detailers",
-    "minutes": "Available in 90 minutes",
-    "waterless": "Waterless options",
-    "satisfaction": "100% satisfaction guarantee",
-    "professionals": "150+ professionals",
-    "cashless": "Cashless & secure"
-  },
   "locations": {
-    "eyebrow": "Now serving",
-    "title": "Trusted detailers in your neighborhood",
-    "subtitle": "Pick your county to see availability and pricing in your area.",
-    "missing": "Don't see your location?",
-    "letUsKnow": "Let us know",
-    "expanding": "— we're expanding fast."
+    "eyebrow": "Service area",
+    "mapNote": "We also travel to the Zielona Góra area."
   },
   "why": {
     "eyebrow": "Why da.detailing",
@@ -61,11 +48,7 @@
   "services": {
     "eyebrow": "Services",
     "title": "Services for your lifestyle",
-    "subtitle": "150+ professionals, fully equipped and insured. Prices may vary per market.",
-    "all": "All",
-    "wash": "Wash",
     "detail": "Detail",
-    "protection": "Protection",
     "packageDetails": "Package details",
     "bookNow": "Book now",
     "from": "from",
@@ -146,38 +129,16 @@
     },
     "terms": "Minimum 12-month term. $59 early termination fee. Membership fee is non-refundable."
   },
-  "repairs": {
-    "eyebrow": "More than a clean",
-    "title": "More than just a cleaning service. We do common repairs too.",
-    "items": {
-      "paintlessDent": {
-        "name": "Paintless Dent Repair",
-        "blurb": "Remove minor dents and dings without affecting your factory paint finish."
-      },
-      "titaniumGloss": {
-        "name": "Titanium Gloss",
-        "blurb": "Multi-stage paint correction and ceramic coating for a flawless showroom shine."
-      },
-      "windowTinting": {
-        "name": "Window Tinting",
-        "blurb": "Premium tint films that cut heat, glare, and UV while elevating your car's look."
-      },
-      "wheelRim": {
-        "name": "Wheel & Rim Repair",
-        "blurb": "Fix scratches, scrapes, and curb damage so your wheels look brand new again."
-      }
-    }
-  },
   "testimonials": {
     "john": {
       "quote": "Everything was done without water, hand polished and detailed. I can't believe how convenient it was to get that new car smell!",
       "name": "John",
-      "location": "Los Angeles, CA"
+      "location": "Zielona Góra"
     },
     "josh": {
       "quote": "I highly recommend da.detailing to anyone looking for a convenient and top-quality car cleaning service. I'll definitely be a repeat customer.",
       "name": "Josh",
-      "location": "Miami, FL"
+      "location": "Nowa Sól"
     }
   },
   "howItWorks": {
@@ -198,6 +159,7 @@
     "title": "Let us help you get that new car smell today",
     "subtitle": "Sign up and we'll get a fully equipped detailer to your location in as little as 90 minutes.",
     "bookNow": "Book now",
+    "callNow": "Call: +48 579 254 800",
     "viewMembership": "View membership"
   },
   "faq": {
@@ -230,7 +192,7 @@
       },
       "q7": {
         "question": "I'm not sure what I/my car needs: is there anyone I can talk to?",
-        "answer": "Our dedicated customer support team is here to assist you in selecting the perfect package for your car's needs. Feel free to reach out at (855) 210-1337 or email support@da.detailing for personalized advice and support."
+        "answer": "Our dedicated customer support team is here to assist you in selecting the perfect package for your car's needs. Feel free to reach out at +48 579 254 800 or email da.detailing.zg@gmail.com for personalized advice and support."
       }
     }
   },
@@ -247,11 +209,10 @@
     "signUp": "Sign up",
     "membership": "Membership",
     "pricing": "Pricing",
-    "repairs": "Repairs",
     "rights": "All rights reserved.",
-    "location": "Los Angeles, CA",
-    "phone": "(855) 210-1337",
-    "email": "support@da.detailing"
+    "location": "Zielona Góra, Poland",
+    "phone": "+48 579 254 800",
+    "email": "da.detailing.zg@gmail.com"
   },
   "language": {
     "label": "Language",

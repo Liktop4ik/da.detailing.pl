@@ -18,29 +18,16 @@
     "title": "Detailing",
     "titleAccent": "który przyjeżdża do Ciebie",
     "subtitle": "Profesjonalne mycie i detailing ręczne w domu lub biurze. Sprawdzeni, ubezpieczeni detailerzy przyjeżdżają w pełni wyposażeni — Ty wybierasz czas i miejsce.",
-    "bookNow": "Rezerwuj",
     "viewPricing": "Zobacz cennik",
-    "reviews": "Ponad 10 000 opinii 5-gwiazdkowych od 2015",
+    "bookingNotice": "Rezerwacje można złożyć telefonicznie",
+    "orInstagram": "lub przez Instagram:",
     "insured": "Ubezpieczeni i sprawdzeni detailerzy",
     "waterless": "Dostępna opcja bezwodna",
     "detailers": "Ponad 150 detailerów w trasie"
   },
-  "marquee": {
-    "reviews": "Ponad 10 000 opinii 5-gwiazdkowych",
-    "vetted": "Sprawdzeni i ubezpieczeni detailerzy",
-    "minutes": "Dostępne w 90 minut",
-    "waterless": "Opcje bezwodne",
-    "satisfaction": "100% gwarancja satysfakcji",
-    "professionals": "Ponad 150 profesjonalistów",
-    "cashless": "Bezgotówkowo i bezpiecznie"
-  },
   "locations": {
     "eyebrow": "Obsługiwane obszary",
-    "title": "Sprawdzeni detailerzy w Twojej okolicy",
-    "subtitle": "Wybierz swoje hrabstwo, aby zobaczyć dostępność i ceny w Twojej okolicy.",
-    "missing": "Nie widzisz swojej lokalizacji?",
-    "letUsKnow": "Daj nam znać",
-    "expanding": "— szybko się rozwijamy."
+    "mapNote": "Również dojeżdżamy w okolice Zielonej Góry."
   },
   "why": {
     "eyebrow": "Dlaczego da.detailing",
@@ -61,11 +48,7 @@
   "services": {
     "eyebrow": "Usługi",
     "title": "Usługi dopasowane do Twojego stylu życia",
-    "subtitle": "Ponad 150 profesjonalistów, w pełni wyposażonych i ubezpieczonych. Ceny mogą się różnić w zależności od rynku.",
-    "all": "Wszystkie",
-    "wash": "Mycie",
     "detail": "Detailing",
-    "protection": "Ochrona",
     "packageDetails": "Szczegóły pakietu",
     "bookNow": "Rezerwuj",
     "from": "od",
@@ -146,38 +129,16 @@
     },
     "terms": "Minimalny okres 12 miesięcy. 59 $ opłaty za wcześniejsze rozwiązanie. Opłata członkowska nie podlega zwrotowi."
   },
-  "repairs": {
-    "eyebrow": "Więcej niż mycie",
-    "title": "Więcej niż serwis czyszczący. Robimy też popularne naprawy.",
-    "items": {
-      "paintlessDent": {
-        "name": "Bezbarwne usuwanie wgnieceń",
-        "blurb": "Usuń drobne wgniecenia i zarysowania bez wpływu na fabryczny lakier."
-      },
-      "titaniumGloss": {
-        "name": "Titanium Gloss",
-        "blurb": "Wieloetapowa korekta lakieru i powłoka ceramiczna dla bez skazy połysku jak z salonu."
-      },
-      "windowTinting": {
-        "name": "Przyciemnianie szyb",
-        "blurb": "Premium folie przyciemniające, które redukują ciepło, odblaski i UV, podnosząc wygląd auta."
-      },
-      "wheelRim": {
-        "name": "Naprawa kół i felg",
-        "blurb": "Napraw rysy, otarcia i uszkodzenia od krawężników, by felgi wyglądały jak nowe."
-      }
-    }
-  },
   "testimonials": {
     "john": {
       "quote": "Wszystko zrobiono bez wody, ręcznie polerowane i detailowane. Nie wierzę, jak wygodne to było — zapach nowego auta!",
       "name": "John",
-      "location": "Los Angeles, CA"
+      "location": "Zielona Góra"
     },
     "josh": {
       "quote": "Zdecydowanie polecam da.detailing każdemu, kto szuka wygodnej i najwyższej jakości usługi czyszczenia auta. Na pewno zostanę stałym klientem.",
       "name": "Josh",
-      "location": "Miami, FL"
+      "location": "Nowa Sól"
     }
   },
   "howItWorks": {
@@ -198,6 +159,7 @@
     "title": "Pozwól nam pomóc Ci odzyskać zapach nowego auta już dziś",
     "subtitle": "Zapisz się, a przyślemy w pełni wyposażonego detailera na Twoją lokalizację w zaledwie 90 minut.",
     "bookNow": "Rezerwuj",
+    "callNow": "Zadzwoń: +48 579 254 800",
     "viewMembership": "Zobacz członkostwo"
   },
   "faq": {
@@ -230,7 +192,7 @@
       },
       "q7": {
         "question": "Nie wiem, czego potrzebuję ja/moje auto: czy jest z kimś, z kim mogę porozmawiać?",
-        "answer": "Nasz dedykowany zespół wsparcia klienta pomoże Ci wybrać idealny pakiet dla potrzeb Twojego auta. Skontaktuj się pod (855) 210-1337 lub napisz na support@da.detailing, aby uzyskać spersonalizowaną poradę i wsparcie."
+        "answer": "Nasz dedykowany zespół wsparcia klienta pomoże Ci wybrać idealny pakiet dla potrzeb Twojego auta. Skontaktuj się pod +48 579 254 800 lub napisz na da.detailing.zg@gmail.com, aby uzyskać spersonalizowaną poradę i wsparcie."
       }
     }
   },
@@ -247,11 +209,10 @@
     "signUp": "Rejestracja",
     "membership": "Członkostwo",
     "pricing": "Cennik",
-    "repairs": "Naprawy",
     "rights": "Wszelkie prawa zastrzeżone.",
-    "location": "Los Angeles, CA",
-    "phone": "(855) 210-1337",
-    "email": "support@da.detailing"
+    "location": "Zielona Góra, Polska",
+    "phone": "+48 579 254 800",
+    "email": "da.detailing.zg@gmail.com"
   },
   "language": {
     "label": "Język",

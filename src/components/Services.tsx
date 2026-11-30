@@ -106,18 +106,10 @@ function ServiceCard({ service, index }: { service: Service; index: number }) {
   );
 }
 
+const detailServices = services.filter((s) => s.category === 'Detail');
+
 export default function Services() {
   const { t } = useTranslation();
-  const [active, setActive] = useState<Category | 'All'>('All');
-
-  const filtered = active === 'All' ? services : services.filter((s) => s.category === active);
-
-  const tabs: { key: 'All' | Category; label: string }[] = [
-    { key: 'All', label: t('services.all') },
-    { key: 'Wash', label: t('services.wash') },
-    { key: 'Detail', label: t('services.detail') },
-    { key: 'Protection', label: t('services.protection') },
-  ];
 
   return (
     <section id="services" className="relative py-20 md:py-28">
@@ -125,28 +117,10 @@ export default function Services() {
         <div className="reveal mx-auto max-w-2xl text-center">
           <p className="eyebrow">{t('services.eyebrow')}</p>
           <h2 className="section-title mt-3">{t('services.title')}</h2>
-          <p className="mt-4 text-slate-400">{t('services.subtitle')}</p>
-        </div>
-
-        {/* Tabs */}
-        <div className="reveal mt-10 flex flex-wrap justify-center gap-2">
-          {tabs.map((tab) => (
-            <button
-              key={tab.key}
-              onClick={() => setActive(tab.key)}
-              className={`rounded-full px-5 py-2 text-sm font-semibold transition-all duration-300 ${
-                active === tab.key
-                  ? 'bg-brand-500 text-white shadow-glow'
-                  : 'border border-white/10 text-slate-300 hover:border-brand-400/40 hover:text-white'
-              }`}
-            >
-              {tab.label}
-            </button>
-          ))}
         </div>
 
         <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-          {filtered.map((s, i) => (
+          {detailServices.map((s, i) => (
             <ServiceCard key={s.id} service={s} index={i} />
           ))}
         </div>
