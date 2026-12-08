@@ -8,24 +8,24 @@ type GalleryImage = {
 
 const galleryImages: GalleryImage[] = [
   {
-    src: 'https://images.pexels.com/photos/31389821/pexels-photo-31389821.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
-    alt: 'Profesjonalne czyszczenie wnętrza samochodu',
+    src: '/gallery/IMG_3288_4.jpeg',
+    alt: 'Czyste wnętrze samochodu z jasną tapicerką',
   },
   {
-    src: 'https://images.pexels.com/photos/31154217/pexels-photo-31154217.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
-    alt: 'Detailing samochodu wykonywany w warsztacie',
+    src: '/gallery/IMG_3303_4.jpeg',
+    alt: 'Wyczyszczona wykładzina samochodowa',
   },
   {
-    src: 'https://images.pexels.com/photos/29504459/pexels-photo-29504459.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
-    alt: 'Zadbane wnętrze luksusowego samochodu',
+    src: '/gallery/IMG_3514_5.jpeg',
+    alt: 'Odświeżona konsola środkowa samochodu',
   },
   {
-    src: 'https://images.pexels.com/photos/30589155/pexels-photo-30589155.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
-    alt: 'Profesjonalne czyszczenie samochodu',
+    src: '/gallery/IMG_3525_5.jpeg',
+    alt: 'Czyste wnętrze samochodu z widokiem na kierownicę',
   },
   {
-    src: 'https://images.pexels.com/photos/29909578/pexels-photo-29909578.jpeg?auto=compress&cs=tinysrgb&h=650&w=940',
-    alt: 'Dokładne czyszczenie wnętrza samochodu',
+    src: '/gallery/IMG_3558_5.jpeg',
+    alt: 'Wyczyszczona przestrzeń na nogi i dywanik',
   },
   { src: null, alt: 'Miejsce na kolejne zdjęcie realizacji' },
 ];
