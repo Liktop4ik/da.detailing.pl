@@ -1,17 +1,11 @@
 import { Sparkles, Instagram, MapPin, Phone, Mail } from 'lucide-react';
 import { useTranslation } from '@/i18n/TranslationContext';
+import { services } from '@/data/services';
 
 export default function Footer() {
   const { t } = useTranslation();
 
-  const serviceLinks = [
-    t('services.items.goldWash.name'),
-    t('services.items.expressDetail.name'),
-    t('services.items.interiorDetail.name'),
-    t('services.items.deluxeDetail.name'),
-    t('services.items.signatureDetail.name'),
-    t('services.items.diamondCeramic.name'),
-  ];
+  const serviceLinks = services.map((service) => service.name);
 
   const companyLinks = [
     t('footer.about'),

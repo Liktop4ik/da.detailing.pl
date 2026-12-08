@@ -3,40 +3,43 @@
 ## Product intent & audience
 
 - Car detailing service website for **DA Detailing**, a single local business based in **Zielona Góra, Poland**.
-- Originally adapted from a US-based detailing marketplace template; now localized to a Polish single-location operation.
 - Audience: vehicle owners in Zielona Góra and surrounding areas (Nowa Sól, Sulechów, Świebodzin).
 - Booking is handled externally — phone or Instagram DM — not via an in-app booking flow.
+- Focus is **interior detailing only**; the services list contains exactly two offerings (no other categories/packages).
 
 ## Brand personality & voice
 
-- Professional, trustworthy auto-detailing brand.
-- On-site copy is **Polish-first**; English and Ukrainian locale translations are maintained in parallel.
-- Clean, direct messaging; no exaggerated social-proof claims (removed stats like "ponad 10000 opinii" and "ponad 150 profesjonalistów").
+- Professional, trustworthy auto-detailing brand; clean, direct Polish-first copy.
+- No exaggerated social-proof claims (removed stats like "ponad 10000 opinii").
 
 ## Visual design & UX direction
 
 - **Tech**: Vite + React (JSX), Tailwind CSS, Lucide React icons. No extra UI/icon packages.
 - **Path alias**: `@/` → `src/` (e.g. `@/components/Foo`).
-- **i18n**: Three locale dictionaries (pl, en, ua) — all three must stay in sync when keys change.
-- **Sections currently present**: Hero, Service Areas (Google Map embed), Services (Detailing only), Reviews, Customer Support CTA, Footer.
-- **Removed sections**: Trust/stats bar, "WIĘCEJ NIŻ MYCIE" repairs section, county/region selector, service category filter tabs (Wszystkie / Mycie / Ochrona), "Rezerwuj" booking button.
-- **Footer**: Only Instagram social icon retained; links to `https://www.instagram.com/da.detailing.zg/?hl=uk` in new tab.
-- **Service Areas**: Interactive Google Map centered on Zielona Góra with "Również dojeżdżamy w okolice Zielonej Góry." below.
+- **i18n**: Three locale dictionaries (pl, en, ua) — all three must stay in sync when keys change. **Polish is the default language for new visitors**; a previously selected language is preserved.
+- **Sections**: Hero, Service Areas (Google Map embed), Services, Work Gallery ("NASZE REALIZacje" / subtitle "Zobacz efekty naszej pracy"), Reviews, Customer Support CTA, Footer.
+- **Services section**: Only two cards — "Kompleksowy detailing wnętrza (z praniem)" (od 250 zł, with dirt-level price note) and "Odświeżenie wnętrza (na sucho)" (150 zł). Old expandable/package pricing model replaced.
+- **Work Gallery**: 3–4 column responsive grid, 6 slots, subtle hover zoom, click lightbox/preview. Image array structured for easy swapping (local paths like `/images/praca-1.jpg` or URLs). Currently 5 external stock interior photos + 1 clearly labeled upload-ready slot (user's attached files were not present on disk).
+- **Removed sections**: Trust/stats bar, repairs section, county/region selector, service filter tabs, booking button.
+- **Footer**: Only Instagram social icon, opening `https://www.instagram.com/da.detailing.zg/?hl=uk` in a new tab.
+- **Service Areas**: Google Map embed centered on Zielona Góra with "Również dojeżdżamy w okolice Zielonej Góry."
 
 ## Decisions, constraints & rationale
 
-- Booking via on-site button removed; replaced with notice directing to phone or Instagram — business operates without an online booking system.
-- Only the **Detailing** service category is shown; filter tabs removed entirely.
-- Review location labels localized to Zielona Góra area towns instead of US cities.
-- All contact info unified across site and all three locales:
+- All pricing site-wide uses **zł (PLN)**; every `$`/USD reference removed (including membership text).
+- Booking via on-site button removed; notice directs to phone or Instagram.
+- Only the Detailing service category is shown; filter tabs removed entirely.
+- Contact info unified across site and all three locales:
   - Phone: `+48 579 254 800`
   - Email: `da.detailing.zg@gmail.com`
   - Location: `Zielona Góra, Polska`
-- Translation keys `nav.bookNow` and `cta.callNow` were retained/added even after booking-button removal (still referenced elsewhere).
+- Translation keys `nav.bookNow` and `cta.callNow` retained even after booking-button removal (still referenced elsewhere).
+- Gallery placeholders: user-attached image filenames were unavailable on disk, so guaranteed-loading stock URLs were used instead of broken local references.
 
 ## Open questions & assumptions
 
-- Google Map is embedded (assumed iframe); no API key handling discussed yet.
-- English and Ukrainian translations are assumed to mirror Polish content semantically; exact wording quality not verified by user.
+- User intends to replace gallery stock photos with their own realizations (6th slot is upload-ready; others should be swapped too).
+- Google Map is embedded (assumed iframe); no API key handling discussed.
+- English and Ukrainian translations are assumed to mirror Polish content semantically; wording not verified by user.
 - No analytics, SEO, or performance requirements specified.
 - No CMS or backend; content is hardcoded in components and locale files.

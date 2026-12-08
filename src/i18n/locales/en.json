@@ -118,7 +118,7 @@
     "subtitle": "Join the da.detailing membership and lock in member pricing on every service, plus priority booking and dedicated support.",
     "becomeMember": "Become a member",
     "comparePricing": "Compare pricing",
-    "price": "$39",
+    "price": "39 zł",
     "pricePeriod": "/month, cancel after 12 months",
     "perks": {
       "discount": "Up to 35% off every booking",
@@ -127,7 +127,7 @@
       "support": "Dedicated support line",
       "billing": "Flexible monthly or annual billing"
     },
-    "terms": "Minimum 12-month term. $59 early termination fee. Membership fee is non-refundable."
+    "terms": "Minimum 12-month term. 59 zł early termination fee. Membership fee is non-refundable."
   },
   "testimonials": {
     "john": {
