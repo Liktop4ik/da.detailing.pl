@@ -3,6 +3,7 @@ import Hero from '@/components/Hero';
 import Locations from '@/components/Locations';
 import WhyUs from '@/components/WhyUs';
 import Services from '@/components/Services';
+import Gallery from '@/components/Gallery';
 import Membership from '@/components/Membership';
 import Testimonials from '@/components/Testimonials';
 import HowItWorks from '@/components/HowItWorks';
@@ -22,6 +23,7 @@ function App() {
         <Locations />
         <WhyUs />
         <Services />
+        <Gallery />
         <Membership />
         <Testimonials />
         <HowItWorks />

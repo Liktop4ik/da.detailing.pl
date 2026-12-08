@@ -40,9 +40,7 @@ function getInitialLocale(): Locale {
   if (typeof window === 'undefined') return 'en';
   const stored = window.localStorage.getItem(STORAGE_KEY);
   if (stored && stored in dictionaries) return stored as Locale;
-  const nav = window.navigator.language.slice(0, 2);
-  if (nav in dictionaries) return nav as Locale;
-  return 'en';
+  return 'pl';
 }
 
 export function TranslationProvider({ children }: { children: ReactNode }) {

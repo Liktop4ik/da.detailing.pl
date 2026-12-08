@@ -1,131 +1,56 @@
-import { useState } from 'react';
-import { Droplets, Shield, Clock, ChevronDown, Check, Crown } from 'lucide-react';
+import { Check, Sparkles } from 'lucide-react';
 import { services, type Service } from '@/data/services';
-import { useTranslation } from '@/i18n/TranslationContext';
-
-const categories = ['Wash', 'Detail', 'Protection'] as const;
-type Category = (typeof categories)[number];
-
-const catIcon: Record<Category, typeof Droplets> = {
-  Wash: Droplets,
-  Detail: Shield,
-  Protection: Crown,
-};
-
-const serviceKey: Record<string, string> = {
-  'gold-wash': 'goldWash',
-  'express-detail': 'expressDetail',
-  'interior-detail': 'interiorDetail',
-  'deluxe-detail': 'deluxeDetail',
-  'signature-detail': 'signatureDetail',
-  'diamond-ceramic': 'diamondCeramic',
-  'rim-refinish': 'rimRefinish',
-  'ceramic-windows': 'ceramicWindows',
-  'ceramic-wheels': 'ceramicWheels',
-  'titanium-gloss': 'titaniumGloss',
-};
 
 function ServiceCard({ service, index }: { service: Service; index: number }) {
-  const { t } = useTranslation();
-  const [open, setOpen] = useState(false);
-  const Icon = catIcon[service.category];
-  const key = serviceKey[service.id];
-
   return (
-    <div
-      className="reveal group relative flex flex-col overflow-hidden rounded-2xl border border-white/10 bg-white/[0.03] p-6 transition-all duration-500 hover:border-brand-400/40 hover:bg-white/[0.05]"
-      style={{ transitionDelay: `${(index % 3) * 70}ms` }}
+    <article
+      className="reveal group relative flex h-full flex-col overflow-hidden rounded-3xl border border-white/10 bg-white/[0.04] p-7 transition-all duration-500 hover:-translate-y-1 hover:border-brand-400/40 hover:bg-white/[0.06] md:p-8"
+      style={{ transitionDelay: `${index * 80}ms` }}
     >
-      <div className="flex items-start justify-between gap-4">
-        <div>
-          <span className="inline-flex items-center gap-1.5 rounded-full bg-brand-500/10 px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wider text-brand-300">
-            <Icon className="h-3.5 w-3.5" /> {t(`services.${service.category.toLowerCase()}`)}
-          </span>
-          <h3 className="mt-3 font-display text-2xl font-bold text-white">
-            {t(`services.items.${key}.name`)}
-          </h3>
-        </div>
+      <div className="flex items-start justify-between gap-5">
+        <span className="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-brand-500/10 text-brand-300 ring-1 ring-brand-400/20">
+          <Sparkles className="h-5 w-5" />
+        </span>
+        <span className="rounded-full border border-accent-400/20 bg-accent-500/10 px-3 py-1 text-xs font-semibold uppercase tracking-[0.16em] text-accent-300">
+          Detailing
+        </span>
       </div>
 
-      <p className="mt-3 text-sm leading-relaxed text-slate-400">
-        {t(`services.items.${key}.tagline`)}
-      </p>
+      <h3 className="mt-7 max-w-md font-display text-2xl font-bold leading-tight text-white md:text-[1.7rem]">
+        {service.name}
+      </h3>
+      <p className="mt-4 text-sm leading-7 text-slate-300">{service.description}</p>
 
-      <div className="mt-4 flex items-center gap-2 text-xs text-slate-400">
-        <Clock className="h-3.5 w-3.5 text-accent-400" />
-        {t(`services.items.${key}.cadence`)}
+      <div className="mt-8 border-t border-white/10 pt-6">
+        <div className="flex flex-wrap items-baseline gap-x-2 gap-y-1">
+          {service.pricePrefix && <span className="text-sm text-slate-400">{service.pricePrefix}</span>}
+          <span className="font-display text-4xl font-bold text-white">{service.price} zł</span>
+        </div>
+        {service.priceNote && <p className="mt-2 text-xs text-slate-400">{service.priceNote}</p>}
       </div>
 
-      <div className="mt-5 flex items-end gap-3">
-        <div>
-          <span className="text-3xl font-bold text-white">${service.price}</span>
-          <span className="text-xs text-slate-500"> {t('services.from')}</span>
-        </div>
-        <div className="mb-1 rounded-lg bg-accent-500/10 px-2.5 py-1 text-xs font-semibold text-accent-400">
-          ${service.memberPrice} {t('services.forMembers')}
-        </div>
+      <div className="mt-7 flex items-center gap-2 text-sm text-slate-300">
+        <Check className="h-4 w-4 shrink-0 text-accent-400" />
+        Indywidualna wycena i terminy przez telefon lub Instagram
       </div>
-
-      {/* Expandable details */}
-      <button
-        onClick={() => setOpen((v) => !v)}
-        className="mt-5 flex items-center gap-2 text-sm font-medium text-brand-300 transition-colors hover:text-brand-200"
-      >
-        {t('services.packageDetails')}
-        <ChevronDown
-          className={`h-4 w-4 transition-transform duration-300 ${open ? 'rotate-180' : ''}`}
-        />
-      </button>
-
-      <div
-        className={`grid transition-all duration-500 ${
-          open ? 'mt-4 grid-rows-[1fr] opacity-100' : 'grid-rows-[0fr] opacity-0'
-        }`}
-      >
-        <div className="overflow-hidden">
-          <ul className="space-y-2 border-t border-white/10 pt-4">
-            {service.features.map((f) => (
-              <li key={f} className="flex items-start gap-2.5 text-sm text-slate-300">
-                <Check className="mt-0.5 h-4 w-4 shrink-0 text-accent-400" />
-                {f}
-              </li>
-            ))}
-          </ul>
-          {service.note && (
-            <p className="mt-4 text-xs italic leading-relaxed text-slate-500">
-              {t(`services.items.${key}.note`)}
-            </p>
-          )}
-        </div>
-      </div>
-
-      <a href="#book" className="btn-primary mt-6 w-full">
-        {t('services.bookNow')}
-      </a>
-    </div>
+    </article>
   );
 }
 
-const detailServices = services.filter((s) => s.category === 'Detail');
-
 export default function Services() {
-  const { t } = useTranslation();
-
   return (
     <section id="services" className="relative py-20 md:py-28">
       <div className="container-x">
         <div className="reveal mx-auto max-w-2xl text-center">
-          <p className="eyebrow">{t('services.eyebrow')}</p>
-          <h2 className="section-title mt-3">{t('services.title')}</h2>
+          <p className="eyebrow">USŁUGI</p>
+          <h2 className="section-title mt-3">Detailing wnętrza dopasowany do Twojego auta</h2>
         </div>
 
-        <div className="mt-12 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-          {detailServices.map((s, i) => (
-            <ServiceCard key={s.id} service={s} index={i} />
+        <div className="mt-12 grid gap-6 md:grid-cols-2">
+          {services.map((service, index) => (
+            <ServiceCard key={service.id} service={service} index={index} />
           ))}
         </div>
-
-        <p className="reveal mt-8 text-center text-xs text-slate-500">{t('services.footnote')}</p>
       </div>
     </section>
   );
