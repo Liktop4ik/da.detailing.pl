@@ -1,16 +1,58 @@
 <!doctype html>
-<html lang="en">
+<html lang="pl" class="dark">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>da.detailing — Mobile car detailing that comes to you</title>
-    <meta name="description" content="da.detailing brings professional hand wash and detailing to your driveway. Available in as little as 90 minutes. Trusted detailers, fully equipped and insured." />
-    <meta property="og:image" content="https://bolt.new/static/og_default.png" />
+    <meta name="theme-color" content="#07080A" />
+    <title>DA Detailing — Mobilny detailing wnętrza | Zielona Góra</title>
+    <meta
+      name="description"
+      content="DA Detailing — profesjonalny mobilny detailing wnętrza samochodu w Zielonej Górze i okolicach. Pranie ekstrakcyjne od 250 zł i odświeżenie na sucho za 150 zł. Kontakt: +48 579 254 800."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pl_PL" />
+    <meta property="og:title" content="DA Detailing — Mobilny detailing wnętrza | Zielona Góra" />
+    <meta
+      property="og:description"
+      content="Kompleksowy detailing i pranie wnętrza samochodu z dojazdem w Zielonej Górze i okolicach (Nowa Sól, Sulechów, Świebodzin). Zadzwoń lub napisz na Instagram."
+    />
+    <meta property="og:image" content="/media/hero-studio.webp" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:image" content="https://bolt.new/static/og_default.png" />
+    <meta name="twitter:title" content="DA Detailing — Mobilny detailing wnętrza" />
+    <meta
+      name="twitter:description"
+      content="Profesjonalne czyszczenie i pranie wnętrza samochodu w Zielonej Górze i okolicach."
+    />
+    <meta name="twitter:image" content="/media/hero-studio.webp" />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preload" as="image" href="/media/hero-studio.webp" type="image/webp" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "AutoWash",
+        "name": "DA Detailing",
+        "description": "Mobilny detailing wnętrza samochodu w Zielonej Górze i okolicach. Pranie ekstrakcyjne oraz odświeżenie wnętrza na sucho.",
+        "telephone": "+48579254800",
+        "email": "da.detailing.zg@gmail.com",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Zielona Góra",
+          "addressCountry": "PL"
+        },
+        "areaServed": ["Zielona Góra", "Nowa Sól", "Sulechów", "Świebodzin"],
+        "sameAs": ["https://www.instagram.com/da.detailing.zg/"]
+      }
+    </script>
   </head>
-  <body>
+  <body class="bg-[#07080A] text-[#F5F4F0] antialiased selection:bg-[#F59E0B]/30 selection:text-white">
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>

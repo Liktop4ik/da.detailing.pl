@@ -1,41 +1,52 @@
-import { Clock, ShieldCheck, HeartHandshake } from 'lucide-react';
+import { motion } from 'framer-motion';
 import { useTranslation } from '@/i18n/TranslationContext';
+import en from '@/i18n/locales/en.json';
+import pl from '@/i18n/locales/pl.json';
+import ua from '@/i18n/locales/ua.json';
+
+const DICTS = { pl, en, ua };
 
 export default function WhyUs() {
-  const { t } = useTranslation();
-
-  const items = [
-    { icon: Clock, title: t('why.convenience.title'), blurb: t('why.convenience.blurb') },
-    { icon: ShieldCheck, title: t('why.quality.title'), blurb: t('why.quality.blurb') },
-    { icon: HeartHandshake, title: t('why.trust.title'), blurb: t('why.trust.blurb') },
-  ];
+  const { t, locale } = useTranslation();
+  const items = Object.values(DICTS[locale].why.items);
 
   return (
-    <section id="why" className="relative py-20 md:py-28">
-      <div className="absolute inset-0 -z-10">
-        <div className="absolute left-1/2 top-1/2 h-[400px] w-[700px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-brand-700/15 blur-[150px]" />
-      </div>
+    <section className="relative border-t border-white/[0.06] bg-obsidian-950 py-24 md:py-32">
       <div className="container-x">
-        <div className="reveal mx-auto max-w-2xl text-center">
-          <p className="eyebrow">{t('why.eyebrow')}</p>
-          <h2 className="section-title mt-3">{t('why.title')}</h2>
-        </div>
+        <div className="grid gap-14 lg:grid-cols-12 lg:gap-10">
+          {/* Left Sticky Editorial Header */}
+          <div className="lg:col-span-5 lg:sticky lg:top-28 lg:self-start">
+            <span className="section-eyebrow">{t('why.eyebrow')}</span>
+            <h2 className="display-h2 mt-4">{t('why.title')}</h2>
+          </div>
 
-        <div className="mt-14 grid gap-6 md:grid-cols-3">
-          {items.map((item, i) => (
-            <div
-              key={item.title}
-              className="reveal group relative overflow-hidden rounded-2xl border border-white/10 bg-white/[0.03] p-8 transition-all duration-500 hover:-translate-y-1 hover:border-brand-400/40 hover:bg-white/[0.06]"
-              style={{ transitionDelay: `${i * 60}ms` }}
-            >
-              <div className="absolute -right-10 -top-10 h-32 w-32 rounded-full bg-brand-500/10 blur-2xl transition-opacity group-hover:opacity-100" />
-              <span className="grid h-12 w-12 place-items-center rounded-xl bg-brand-500/15 text-brand-300 ring-1 ring-brand-400/30">
-                <item.icon className="h-6 w-6" />
-              </span>
-              <h3 className="mt-5 font-display text-xl font-bold text-white">{item.title}</h3>
-              <p className="mt-3 text-sm leading-relaxed text-slate-400">{item.blurb}</p>
+          {/* Right Numbered Editorial List */}
+          <div className="lg:col-span-7">
+            <div className="divide-y divide-white/[0.08] border-y border-white/[0.08]">
+              {items.map((item, idx) => (
+                <motion.div
+                  key={item.index}
+                  initial={{ opacity: 0, y: 24 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true, amount: 0.35 }}
+                  transition={{ duration: 0.65, delay: idx * 0.08, ease: [0.22, 1, 0.36, 1] }}
+                  className="group grid gap-4 py-9 sm:grid-cols-[88px_1fr] sm:items-start sm:gap-8 sm:py-11"
+                >
+                  <span className="font-display text-3xl font-semibold tracking-[-0.04em] text-silver-600 transition-colors duration-500 group-hover:text-amberx-400 sm:text-4xl">
+                    {item.index}
+                  </span>
+                  <div>
+                    <h3 className="font-display text-xl font-semibold tracking-[-0.025em] text-ivory sm:text-2xl">
+                      {item.title}
+                    </h3>
+                    <p className="mt-3 max-w-xl text-sm leading-7 text-silver-300 sm:text-base">
+                      {item.body}
+                    </p>
+                  </div>
+                </motion.div>
+              ))}
             </div>
-          ))}
+          </div>
         </div>
       </div>
     </section>

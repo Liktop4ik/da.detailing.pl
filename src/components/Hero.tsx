@@ -1,96 +1,179 @@
-import { MapPin, ShieldCheck, Clock, Droplets, Phone } from 'lucide-react';
+import { useRef } from 'react';
+import { motion, useScroll, useTransform } from 'framer-motion';
+import { ArrowDownRight, ArrowRight, Phone } from 'lucide-react';
 import { useTranslation } from '@/i18n/TranslationContext';
-
-const HERO_IMG =
-  'https://images.pexels.com/photos/28995187/pexels-photo-28995187.jpeg?auto=compress&cs=tinysrgb&w=1400';
+import { SITE } from '@/data/site';
+import AmbientStudioCanvas from '@/components/AmbientStudioCanvas';
+import MagneticButton from '@/components/MagneticButton';
 
 export default function Hero() {
   const { t } = useTranslation();
+  const ref = useRef<HTMLElement>(null);
+  const { scrollYProgress } = useScroll({
+    target: ref,
+    offset: ['start start', 'end start'],
+  });
+
+  const bgY = useTransform(scrollYProgress, [0, 1], ['0%', '14%']);
+  const bgScale = useTransform(scrollYProgress, [0, 1], [1.02, 1.1]);
+  const copyY = useTransform(scrollYProgress, [0, 1], ['0%', '18%']);
+  const copyOpacity = useTransform(scrollYProgress, [0, 0.78], [1, 0]);
 
   return (
-    <section id="top" className="relative overflow-hidden pt-28 md:pt-36">
-      {/* Background */}
-      <div className="absolute inset-0 -z-10">
-        <div className="absolute inset-0 bg-gradient-to-b from-ink-950 via-ink-900 to-ink-950" />
-        <div className="absolute -top-40 left-1/2 h-[520px] w-[820px] -translate-x-1/2 rounded-full bg-brand-600/25 blur-[140px]" />
-        <div className="absolute right-0 top-32 h-[360px] w-[360px] rounded-full bg-accent-500/15 blur-[120px]" />
-        <div className="absolute inset-0 grain opacity-60" />
+    <section
+      id="top"
+      ref={ref}
+      className="relative flex min-h-[100svh] flex-col justify-between overflow-hidden bg-obsidian-950 pt-24"
+    >
+      {/* Background Automotive Centerpiece */}
+      <motion.div
+        style={{ y: bgY, scale: bgScale }}
+        className="absolute inset-0 z-0 origin-center will-change-transform"
+      >
+        <picture>
+          <source srcSet="/media/hero-studio.webp" type="image/webp" />
+          <img
+            src="/media/hero-studio.jpg"
+            alt="Dark metallic luxury vehicle under studio lighting"
+            width={1408}
+            height={768}
+            fetchPriority="high"
+            loading="eager"
+            decoding="async"
+            className="h-full w-full object-cover object-[72%_center] sm:object-[66%_center] lg:object-right"
+          />
+        </picture>
+
+        {/* Precision editorial vignettes for seamless text readability */}
+        <div className="absolute inset-0 bg-gradient-to-r from-obsidian-950 via-obsidian-950/75 to-obsidian-950/15" />
+        <div className="absolute inset-0 bg-gradient-to-t from-obsidian-950 via-obsidian-950/20 to-obsidian-950/60" />
+        {/* Warm studio rim ambient glow */}
+        <div className="pointer-events-none absolute -right-24 top-1/3 h-[420px] w-[420px] rounded-full bg-amberx-500/[0.11] blur-[120px]" />
+      </motion.div>
+
+      {/* Lightweight Interactive Atmosphere Canvas */}
+      <AmbientStudioCanvas />
+
+      {/* Subtle film grain */}
+      <div className="studio-grain absolute inset-0 z-[1] opacity-70" />
+
+      {/* Top micro-telemetry line */}
+      <div className="container-x relative z-10 hidden items-center justify-between pt-4 sm:flex">
+        <span className="font-mono text-[11px] uppercase tracking-[0.26em] text-silver-400">
+          {SITE.coordinates}
+        </span>
+        <span className="font-mono text-[11px] uppercase tracking-[0.22em] text-silver-400">
+          {t('hero.metaRight')}
+        </span>
       </div>
 
-      <div className="container-x grid items-center gap-14 pb-20 lg:grid-cols-[1.05fr_1fr] lg:pb-28">
-        {/* Copy */}
-        <div className="reveal">
-          <span className="inline-flex items-center gap-2 rounded-full border border-brand-400/30 bg-brand-500/10 px-4 py-1.5 text-xs font-semibold text-brand-200">
-            <Clock className="h-3.5 w-3.5" /> {t('hero.badge')}
-          </span>
+      {/* Main Monumental Headline */}
+      <motion.div
+        style={{ y: copyY, opacity: copyOpacity }}
+        className="container-x relative z-10 my-auto py-14 sm:py-16 lg:py-20"
+      >
+        <div className="max-w-3xl">
+          <motion.div
+            initial={{ opacity: 0, y: 18 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
+            className="section-eyebrow"
+          >
+            {t('hero.eyebrow')}
+          </motion.div>
 
-          <h1 className="mt-6 font-display text-4xl font-bold leading-[1.05] text-white sm:text-5xl md:text-6xl">
-            {t('hero.title')}
-            <br />
-            <span className="text-brand-400">{t('hero.titleAccent')}</span>
+          <h1
+            className="mt-6 font-display font-semibold uppercase tracking-[-0.04em] text-ivory"
+            style={{
+              fontSize: 'clamp(2.45rem, 6.8vw, 5.85rem)',
+              lineHeight: 0.96,
+            }}
+          >
+            <span className="block overflow-hidden">
+              <motion.span
+                initial={{ y: '110%' }}
+                animate={{ y: 0 }}
+                transition={{ duration: 0.85, delay: 0.08, ease: [0.16, 1, 0.3, 1] }}
+                className="block"
+              >
+                {t('hero.titleLine1')}
+              </motion.span>
+            </span>
+            <span className="block overflow-hidden">
+              <motion.span
+                initial={{ y: '110%' }}
+                animate={{ y: 0 }}
+                transition={{ duration: 0.85, delay: 0.16, ease: [0.16, 1, 0.3, 1] }}
+                className="block"
+              >
+                {t('hero.titleLine2')}
+              </motion.span>
+            </span>
+            <span className="block overflow-hidden">
+              <motion.span
+                initial={{ y: '110%' }}
+                animate={{ y: 0 }}
+                transition={{ duration: 0.85, delay: 0.24, ease: [0.16, 1, 0.3, 1] }}
+                className="block bg-amber-gradient bg-clip-text text-transparent"
+              >
+                {t('hero.titleAccent')}
+              </motion.span>
+            </span>
           </h1>
 
-          <p className="mt-5 max-w-md text-base leading-relaxed text-slate-300 sm:text-lg">
+          <motion.p
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8, delay: 0.34, ease: [0.22, 1, 0.36, 1] }}
+            className="mt-7 max-w-xl text-base leading-relaxed text-silver-300 sm:text-lg"
+          >
             {t('hero.subtitle')}
-          </p>
+          </motion.p>
 
-          <div className="mt-8 flex flex-wrap items-center gap-3">
-            <a href="#services" className="btn-ghost">
-              {t('hero.viewPricing')}
-            </a>
-          </div>
-
-          <div className="mt-8 flex max-w-md items-start gap-3 rounded-2xl border border-brand-400/30 bg-brand-500/10 p-4">
-            <Phone className="mt-0.5 h-4 w-4 shrink-0 text-brand-300" />
-            <p className="text-sm leading-relaxed text-slate-200">
-              {t('hero.bookingNotice')}{' '}
-              <a
-                href="tel:+48579254800"
-                className="font-semibold text-brand-300 transition-colors hover:text-brand-200"
-              >
-                +48 579 254 800
-              </a>{' '}
-              {t('hero.orInstagram')}{' '}
-              <a
-                href="https://www.instagram.com/da.detailing.zg/?hl=uk"
-                target="_blank"
-                rel="noreferrer"
-                className="font-semibold text-brand-300 transition-colors hover:text-brand-200"
-              >
-                da.detailing.zg
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8, delay: 0.44, ease: [0.22, 1, 0.36, 1] }}
+            className="mt-10 flex flex-wrap items-center gap-4"
+          >
+            <MagneticButton>
+              <a href="#contact" className="btn-amber">
+                <Phone className="h-4 w-4" strokeWidth={2.2} />
+                {t('hero.ctaPrimary')}
               </a>
-            </p>
-          </div>
+            </MagneticButton>
+            <MagneticButton strength={0.18}>
+              <a href="#services" className="btn-outline group">
+                {t('hero.ctaSecondary')}
+                <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
+              </a>
+            </MagneticButton>
+          </motion.div>
+        </div>
+      </motion.div>
 
-          <div className="mt-8 flex items-center gap-2 text-sm text-slate-300">
-            <ShieldCheck className="h-4 w-4 text-accent-400" />
-            {t('hero.insured')}
-          </div>
+      {/* Bottom editorial bar + scroll indicator */}
+      <div className="container-x relative z-10 flex items-end justify-between border-t border-white/[0.08] py-5 sm:py-6">
+        <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
+          <span className="font-mono text-xs text-silver-300">{t('hero.metaLeft')}</span>
+          <a
+            href={SITE.phoneHref}
+            className="hidden items-center gap-1.5 font-mono text-xs text-amberx-400 transition-colors hover:text-amberx-300 sm:inline-flex"
+          >
+            {SITE.phoneDisplay}
+            <ArrowDownRight className="h-3.5 w-3.5" />
+          </a>
         </div>
 
-        {/* Visual */}
-        <div className="reveal relative">
-          <div className="relative overflow-hidden rounded-3xl border border-white/10 shadow-card">
-            <img
-              src={HERO_IMG}
-              alt="A luxury car being foam washed in a modern garage"
-              className="h-[320px] w-full object-cover sm:h-[420px] lg:h-[480px]"
-              loading="eager"
-            />
-            <div className="absolute inset-0 bg-gradient-to-t from-ink-950/80 via-transparent to-transparent" />
-
-            {/* Floating cards */}
-            <div className="absolute left-4 top-4 flex items-center gap-2 rounded-2xl border border-white/10 bg-ink-900/70 px-3 py-2 text-xs font-medium text-white backdrop-blur-md animate-float">
-              <Droplets className="h-4 w-4 text-brand-300" /> {t('hero.waterless')}
-            </div>
-            <div
-              className="absolute bottom-4 right-4 flex items-center gap-2 rounded-2xl border border-white/10 bg-ink-900/70 px-3 py-2 text-xs font-medium text-white backdrop-blur-md animate-float"
-              style={{ animationDelay: '1.5s' }}
-            >
-              <MapPin className="h-4 w-4 text-accent-400" /> {t('hero.detailers')}
-            </div>
-          </div>
-        </div>
+        <a
+          href="#services"
+          className="group flex items-center gap-3 font-mono text-[11px] uppercase tracking-[0.22em] text-silver-400 transition-colors hover:text-ivory"
+        >
+          <span>{t('hero.scroll')}</span>
+          <span className="relative h-8 w-px overflow-hidden bg-white/15">
+            <span className="absolute inset-0 bg-amberx-400 animate-scroll-line" />
+          </span>
+        </a>
       </div>
     </section>
   );

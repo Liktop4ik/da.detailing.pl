@@ -4,62 +4,65 @@ export default {
   theme: {
     extend: {
       colors: {
-        ink: {
-          950: '#070a0f',
-          900: '#0b1018',
-          800: '#111824',
-          700: '#1a2433',
-          600: '#273449',
+        obsidian: {
+          950: '#07080A',
+          900: '#0C0E12',
+          850: '#101318',
+          800: '#151920',
+          700: '#1E232D',
+          600: '#2A313E',
         },
-        brand: {
-          50: '#eaf7ff',
-          100: '#cdeeff',
-          200: '#9bdcff',
-          300: '#5fc4ff',
-          400: '#2aa8ff',
-          500: '#0a8aef',
-          600: '#006fc4',
-          700: '#00599f',
-          800: '#064a80',
-          900: '#0a3d69',
+        ivory: '#F5F4F0',
+        silver: {
+          200: '#D4D7DD',
+          300: '#B0B6C0',
+          400: '#9298A2',
+          500: '#6C7380',
+          600: '#494F5A',
         },
-        accent: {
-          400: '#34e0c0',
-          500: '#0fc9a8',
-          600: '#04a88a',
+        amberx: {
+          300: '#FCD34D',
+          400: '#FBBF24',
+          500: '#F59E0B',
+          600: '#E57A12',
+          700: '#B45309',
         },
       },
       fontFamily: {
-        sans: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
-        display: ['Clash Display', 'Plus Jakarta Sans', 'system-ui', 'sans-serif'],
+        sans: ['Manrope', 'system-ui', '-apple-system', 'sans-serif'],
+        display: ['Unbounded', 'Manrope', 'system-ui', 'sans-serif'],
+        mono: ['JetBrains Mono', 'ui-monospace', 'SFMono-Regular', 'monospace'],
       },
       boxShadow: {
-        glow: '0 0 60px -15px rgba(42,168,255,0.45)',
-        card: '0 24px 60px -28px rgba(0,0,0,0.7)',
+        amber: '0 0 60px -15px rgba(245, 158, 11, 0.35)',
+        'amber-sm': '0 0 28px -8px rgba(245, 158, 11, 0.45)',
+        studio: '0 32px 90px -30px rgba(0, 0, 0, 0.85)',
+      },
+      backgroundImage: {
+        'amber-gradient': 'linear-gradient(135deg, #FBBF24 0%, #F59E0B 50%, #EA580C 100%)',
+        'metallic-line':
+          'linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.18) 50%, rgba(255,255,255,0) 100%)',
       },
       keyframes: {
-        'fade-up': {
-          '0%': { opacity: '0', transform: 'translateY(24px)' },
-          '100%': { opacity: '1', transform: 'translateY(0)' },
-        },
-        'fade-in': {
-          '0%': { opacity: '0' },
-          '100%': { opacity: '1' },
-        },
-        float: {
-          '0%,100%': { transform: 'translateY(0)' },
-          '50%': { transform: 'translateY(-12px)' },
-        },
         marquee: {
-          '0%': { transform: 'translateX(0)' },
-          '100%': { transform: 'translateX(-50%)' },
+          '0%': { transform: 'translate3d(0, 0, 0)' },
+          '100%': { transform: 'translate3d(-50%, 0, 0)' },
+        },
+        'slow-pulse': {
+          '0%, 100%': { opacity: '0.45' },
+          '50%': { opacity: '0.9' },
+        },
+        'scroll-line': {
+          '0%': { transform: 'scaleY(0)', transformOrigin: 'top', opacity: '0' },
+          '35%': { transform: 'scaleY(1)', transformOrigin: 'top', opacity: '1' },
+          '70%': { transform: 'scaleY(1)', transformOrigin: 'bottom', opacity: '1' },
+          '100%': { transform: 'scaleY(0)', transformOrigin: 'bottom', opacity: '0' },
         },
       },
       animation: {
-        'fade-up': 'fade-up 0.7s ease-out both',
-        'fade-in': 'fade-in 0.8s ease-out both',
-        float: 'float 6s ease-in-out infinite',
-        marquee: 'marquee 30s linear infinite',
+        marquee: 'marquee 38s linear infinite',
+        'slow-pulse': 'slow-pulse 4s ease-in-out infinite',
+        'scroll-line': 'scroll-line 2.4s cubic-bezier(0.65, 0, 0.35, 1) infinite',
       },
     },
   },

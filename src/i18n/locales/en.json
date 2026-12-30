@@ -1,223 +1,258 @@
 {
   "brand": {
     "name": "da.detailing",
-    "tagline": "The mobile car detailing service that comes to you. Vetted, insured professionals at your doorstep in as little as 90 minutes."
+    "tagline": "Mobile interior car detailing in Zielona Góra and surrounding areas. Deep extraction cleaning and dry cabin refresh right at your address."
   },
   "nav": {
-    "pricing": "Pricing",
-    "membership": "Membership",
-    "repairs": "Repairs",
-    "about": "About",
-    "locations": "Locations",
-    "support": "Support",
-    "login": "Login",
-    "bookNow": "Book now"
+    "services": "Services",
+    "compare": "Compare",
+    "gallery": "Gallery",
+    "process": "Process",
+    "locations": "Area",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "bookNow": "Book now",
+    "menu": "Menu",
+    "close": "Close"
   },
   "hero": {
-    "badge": "Available in as little as 90 minutes",
-    "title": "The car detail",
-    "titleAccent": "that comes to you",
-    "subtitle": "Professional hand wash and detailing at your home or office. Vetted, insured detailers arrive fully equipped — you just pick the time and place.",
-    "viewPricing": "View pricing",
-    "bookingNotice": "Bookings can be made by phone",
-    "orInstagram": "or via Instagram:",
-    "insured": "Insured & vetted detailers",
-    "waterless": "Waterless option available",
-    "detailers": "150+ detailers on the road"
+    "eyebrow": "Zielona Góra · Mobile interior detailing",
+    "titleLine1": "Interior",
+    "titleLine2": "in a new",
+    "titleAccent": "light.",
+    "subtitle": "Deep interior detailing with extraction washing and quick dry cabin refreshes — brought directly to your home or office in Zielona Góra and nearby towns.",
+    "ctaPrimary": "Book a visit",
+    "ctaSecondary": "Explore services",
+    "scroll": "Scroll",
+    "metaLeft": "Deep clean from 250 zł · Dry 150 zł",
+    "metaRight": "Area: ZG · Nowa Sól · Sulechów · Świebodzin"
   },
-  "locations": {
-    "eyebrow": "Service area",
-    "mapNote": "We also travel to the Zielona Góra area."
-  },
-  "why": {
-    "eyebrow": "Why da.detailing",
-    "title": "Built around your time, your car, your trust",
-    "convenience": {
-      "title": "Convenience",
-      "blurb": "Get your car washed or detailed from the comfort of your home. Book easy for today or plan ahead."
-    },
-    "quality": {
-      "title": "Quality",
-      "blurb": "Experience exceptional service from our largest network of expert and insured detailers."
-    },
-    "trust": {
-      "title": "Trust",
-      "blurb": "Enjoy peace of mind with our 100% satisfaction policy and a dedicated support team."
-    }
+  "marquee": {
+    "items": [
+      "Mobile interior detailing",
+      "Extraction cleaning from 250 zł",
+      "Dry interior refresh 150 zł",
+      "Zielona Góra",
+      "Nowa Sól",
+      "Sulechów",
+      "Świebodzin"
+    ]
   },
   "services": {
     "eyebrow": "Services",
-    "title": "Services for your lifestyle",
-    "detail": "Detail",
-    "packageDetails": "Package details",
-    "bookNow": "Book now",
+    "title": "Two focused services. Uncompromising cabin care.",
+    "subtitle": "We focus exclusively on car interiors — from a precise dry refresh to deep extraction washing and plastic dressing.",
     "from": "from",
-    "forMembers": "for members",
-    "footnote": "*Price may vary per market. Member pricing requires an active membership.",
+    "priceUnit": "zł",
+    "includesLabel": "What is included",
+    "ctaSelect": "Ask about this package",
+    "ctaCall": "Call now",
     "items": {
-      "goldWash": {
-        "name": "Gold Wash",
-        "tagline": "Essential inside-out wash for regular upkeep.",
-        "cadence": "Weekly or every 200 mi."
+      "deep": {
+        "tag": "Full interior restoration",
+        "name": "Complete interior detailing (with extraction wash)",
+        "description": "Full deep cleaning of the entire vehicle interior including extraction washing of seats, rear bench and floor mats, plastic cleaning and protective dressing, and interior glass cleaning.",
+        "priceNote": "Final price depends on the condition and dirt level.",
+        "includes": [
+          "Extraction wash of seats, rear bench and floor mats",
+          "Deep cleaning of the entire vehicle cabin",
+          "Plastic cleaning and protective dressing",
+          "Streak-free interior glass cleaning"
+        ]
       },
-      "expressDetail": {
-        "name": "Express Detail",
-        "tagline": "Comprehensive wash and wax for an eye-catching finish.",
-        "cadence": "Monthly or every 500 mi."
-      },
-      "interiorDetail": {
-        "name": "Interior Detail",
-        "tagline": "Extensive detail for advanced interior protection and comfort.",
-        "cadence": "Every 2 months or as needed."
-      },
-      "deluxeDetail": {
-        "name": "Deluxe Detail",
-        "tagline": "Essential detailing to protect and maintain your car's shine.",
-        "cadence": "Every 3 months or 1500 mi."
-      },
-      "signatureDetail": {
-        "name": "Signature Detail",
-        "tagline": "Advanced detailing for a showroom finish and superior protection.",
-        "cadence": "Every 6 months or 5000 mi."
-      },
-      "diamondCeramic": {
-        "name": "Diamond Ceramic",
-        "tagline": "Enhance and protect your paint with a deep, lasting gloss for up to 3 years.",
-        "cadence": "Once a year.",
-        "note": "Hydrophobic effects may fade; regular, proper hand washes help preserve the finish and prevent marring."
-      },
-      "rimRefinish": {
-        "name": "Rim Refinish",
-        "tagline": "Fix scratches, scrapes, and curb damage, ensuring like-new wheels.",
-        "cadence": "As needed.",
-        "note": "Service is only intended to fix cosmetic damage and is not a suitable repair for structural damage to the wheel."
-      },
-      "ceramicWindows": {
-        "name": "Ceramic Windows",
-        "tagline": "Maintain your windows spotless, UV-protected, and shining for years.",
-        "cadence": "Every 1–3 years.",
-        "note": "Hydrophobic effects may fade; regular, proper hand washes help preserve the finish and prevent marring."
-      },
-      "ceramicWheels": {
-        "name": "Ceramic Wheels",
-        "tagline": "Keep your rims and wheels glossy, dust resistant and scratch-free for years.",
-        "cadence": "Every 1–3 years.",
-        "note": "Hydrophobic effects may fade; regular, proper hand washes help preserve the finish and prevent marring."
-      },
-      "titaniumGloss": {
-        "name": "Titanium Gloss",
-        "tagline": "Restore your car's paint to a flawless, glossy, and durably protected finish.",
-        "cadence": "Every 1–3 years.",
-        "note": "Results may vary, and not all defects can be removed due to their depth or the condition of the vehicle's paint."
+      "dry": {
+        "tag": "Quick cabin refresh",
+        "name": "Interior refresh (dry)",
+        "description": "Thorough dry vacuuming of the entire cabin and trunk (without wet extraction), cockpit and plastic trim cleaning, and interior glass cleaning.",
+        "priceNote": "Flat starting rate for a standard interior.",
+        "includes": [
+          "Thorough dry vacuuming of interior and trunk",
+          "Performed without a wet extraction vacuum",
+          "Cockpit and plastic trim cleaning",
+          "Interior glass cleaning"
+        ]
       }
     }
   },
-  "membership": {
-    "eyebrow": "Membership",
-    "title": "Wash more. Pay less.",
-    "subtitle": "Join the da.detailing membership and lock in member pricing on every service, plus priority booking and dedicated support.",
-    "becomeMember": "Become a member",
-    "comparePricing": "Compare pricing",
-    "price": "39 zł",
-    "pricePeriod": "/month, cancel after 12 months",
-    "perks": {
-      "discount": "Up to 35% off every booking",
-      "priority": "Priority scheduling — book ahead of everyone else",
-      "packages": "Exclusive member-only packages",
-      "support": "Dedicated support line",
-      "billing": "Flexible monthly or annual billing"
-    },
-    "terms": "Minimum 12-month term. 59 zł early termination fee. Membership fee is non-refundable."
+  "beforeAfter": {
+    "eyebrow": "Comparison",
+    "title": "See the shift in one slide.",
+    "subtitle": "Drag the divider to preview the interactive comparison. Shown below is an illustrative studio visualization — reserved for real before-and-after client photos.",
+    "disclaimer": "Illustrative visualization — not an actual client vehicle",
+    "beforeLabel": "Before",
+    "afterLabel": "After",
+    "dragHint": "Drag slider left or right",
+    "captionLeft": "Interior before cleaning (visualization)",
+    "captionRight": "Fresh matte leather and vacuumed carpet (visualization)"
   },
-  "testimonials": {
-    "john": {
-      "quote": "Everything was done without water, hand polished and detailed. I can't believe how convenient it was to get that new car smell!",
-      "name": "John",
-      "location": "Zielona Góra"
-    },
-    "josh": {
-      "quote": "I highly recommend da.detailing to anyone looking for a convenient and top-quality car cleaning service. I'll definitely be a repeat customer.",
-      "name": "Josh",
-      "location": "Nowa Sól"
+  "why": {
+    "eyebrow": "Why us",
+    "title": "Detailing built around convenience and detail.",
+    "items": {
+      "mobile": {
+        "index": "01",
+        "title": "We come to your address",
+        "body": "Serving Zielona Góra and nearby towns — Nowa Sól, Sulechów and Świebodzin. No dropping off or waiting at a shop."
+      },
+      "interior": {
+        "index": "02",
+        "title": "100% focused on interiors",
+        "body": "Instead of bloated menus, we offer two dedicated services: deep extraction cleaning and thorough dry refreshes."
+      },
+      "pricing": {
+        "index": "03",
+        "title": "Clear pricing and direct contact",
+        "body": "Dry refresh is 150 zł and complete detailing with extraction wash starts from 250 zł depending on dirt level. Book directly via phone or Instagram."
+      }
     }
   },
-  "howItWorks": {
-    "eyebrow": "How it works",
-    "title": "How does da.detailing work?",
-    "step1": "Step 1",
-    "step1Title": "Book your appointment",
-    "step1Blurb": "Tell us when and where. We'll be there within 90 minutes.",
-    "step2": "Step 2",
-    "step2Title": "We come to you",
-    "step2Blurb": "An assigned detailer will arrive fully equipped to complete your service at the selected location.",
-    "step3": "Step 3",
-    "step3Title": "Rate your detailer",
-    "step3Blurb": "You only get charged after the service. Tell us how we did and rate your detailer."
+  "gallery": {
+    "eyebrow": "Our work",
+    "title": "See the results of our work.",
+    "subtitle": "Authentic interior photographs from real jobs — clean upholstery, refreshed plastics, and spotless carpeting.",
+    "openPhoto": "Enlarge photo",
+    "closeLightbox": "Close preview",
+    "prevPhoto": "Previous photo",
+    "nextPhoto": "Next photo",
+    "slotLabel": "Space for next photo",
+    "slotHint": "New finished interiors are regularly shared on Instagram.",
+    "slotCta": "Visit @da.detailing.zg",
+    "items": {
+      "leather": {
+        "alt": "Clean car interior with light leather seat and dark carpet",
+        "caption": "Light leather seat and clean carpet"
+      },
+      "carpet": {
+        "alt": "Freshly cleaned grey car carpet around the pedals",
+        "caption": "Cleaned footwell carpeting"
+      },
+      "cockpit": {
+        "alt": "Clean car cockpit with steering wheel and instrument cluster",
+        "caption": "Steering wheel and cockpit details"
+      },
+      "console": {
+        "alt": "Refreshed center console with brushed aluminum trim",
+        "caption": "Center console and switchgear"
+      },
+      "mat": {
+        "alt": "Clean footwell with protective paper floor mat",
+        "caption": "Clean floor mat with protective liner"
+      }
+    }
   },
-  "cta": {
-    "badge": "New car smell, guaranteed",
-    "title": "Let us help you get that new car smell today",
-    "subtitle": "Sign up and we'll get a fully equipped detailer to your location in as little as 90 minutes.",
-    "bookNow": "Book now",
-    "callNow": "Call: +48 579 254 800",
-    "viewMembership": "View membership"
+  "process": {
+    "eyebrow": "How it works",
+    "title": "Four simple steps to a fresh cabin.",
+    "steps": {
+      "s1": {
+        "index": "01",
+        "title": "Get in touch",
+        "body": "Call +48 579 254 800, message us on Instagram @da.detailing.zg, or email us with a short note about your car."
+      },
+      "s2": {
+        "index": "02",
+        "title": "Choose your service",
+        "body": "Together we pick the dry refresh (150 zł) or complete interior detailing with extraction wash (from 250 zł)."
+      },
+      "s3": {
+        "index": "03",
+        "title": "We take care of your car",
+        "body": "We arrive at your chosen location and carefully clean every interior surface — seats, carpets, plastics, and glass."
+      },
+      "s4": {
+        "index": "04",
+        "title": "Enjoy the result",
+        "body": "Step back into a clean, refreshed, and comfortable cabin ready for every drive."
+      }
+    }
+  },
+  "locations": {
+    "eyebrow": "Service area",
+    "title": "Zielona Góra and surroundings.",
+    "subtitle": "Mobile visits across Zielona Góra and neighboring towns. Located slightly farther out? Call us to check availability.",
+    "note": "We also travel to the Zielona Góra area.",
+    "mapTitle": "Service area map — Zielona Góra"
   },
   "faq": {
-    "eyebrow": "Support",
-    "title": "Frequently asked questions",
+    "eyebrow": "FAQ",
+    "title": "Frequently asked questions.",
     "items": {
       "q1": {
-        "question": "What's the difference between da.detailing and local car washes?",
-        "answer": "Choosing da.detailing means enjoying unparalleled convenience — imagine having a professional come directly to your home or office to wash your car. Our professionals aren't just any detailers; they've been thoroughly vetted, demonstrating their exceptional skills in person before joining our platform. Fully equipped and insured, they're ready to deliver top-notch service wherever you are."
+        "question": "Which services do you offer?",
+        "answer": "We focus on interior car detailing with two clear packages: complete interior detailing with extraction washing (from 250 zł, depending on dirt level) and dry interior refresh without wet extraction (150 zł)."
       },
       "q2": {
-        "question": "Do I need to have any equipment?",
-        "answer": "No, you don't! Our detailers arrive fully prepared with all the necessary supplies, including a generator for power and a water supply."
+        "question": "What determines the final price for deep cleaning?",
+        "answer": "Complete interior detailing starts at 250 zł and depends on the dirt level of seats, carpets, and overall interior condition. We confirm the quote directly when we speak."
       },
       "q3": {
-        "question": "Can you wash the car in any location?",
-        "answer": "To ensure the best service, your car should be parked in an easily accessible location. Please note, that we do not service cars in public parking lots (e.g., grocery stores, malls). Suitable locations include an outdoor parking spot with ample space, an indoor garage or parking area with service authorization, or your home's driveway. For indoor parking services, please provide any necessary access details (like gate codes) when booking."
+        "question": "Where do you travel?",
+        "answer": "We operate mobile across Zielona Góra and nearby towns including Nowa Sól, Sulechów, and Świebodzin. Call to confirm other locations."
       },
       "q4": {
-        "question": "How do I pay for the service?",
-        "answer": "da.detailing operates on a cashless basis for your convenience and security. Payments can be effortlessly made through our app or website, using a debit or credit card. Our platform is designed to be secure and user-friendly, ensuring a smooth transaction process."
+        "question": "How do I book an appointment?",
+        "answer": "Bookings are arranged directly — by phone at +48 579 254 800, via Instagram DM (@da.detailing.zg), or by email at da.detailing.zg@gmail.com."
       },
       "q5": {
-        "question": "How will you access the car?",
-        "answer": "Upon arrival, the detailer will contact you to coordinate access to your vehicle. You can either meet the detailer in person or provide specific instructions for vehicle access when booking your service."
+        "question": "What is the difference between the dry refresh and complete detailing?",
+        "answer": "The dry refresh (150 zł) covers thorough cabin and trunk vacuuming without wet extraction, cockpit and plastic cleaning, and interior glass. Complete detailing (from 250 zł) adds extraction washing of seats, bench, and mats plus protective plastic dressing."
       },
       "q6": {
-        "question": "What if I have more than one car?",
-        "answer": "Easily manage multiple vehicles with our service! Simply use the multiple-car feature on our app or website to schedule services for all your vehicles, ensuring the same detailer takes care of each one."
-      },
-      "q7": {
-        "question": "I'm not sure what I/my car needs: is there anyone I can talk to?",
-        "answer": "Our dedicated customer support team is here to assist you in selecting the perfect package for your car's needs. Feel free to reach out at +48 579 254 800 or email da.detailing.zg@gmail.com for personalized advice and support."
+        "question": "Not sure which service my car needs?",
+        "answer": "Reach out by phone or send a few quick photos on Instagram DM — we will recommend the right package and share an estimate."
       }
+    }
+  },
+  "contact": {
+    "eyebrow": "Contact & booking",
+    "title": "Ready for a fresh interior?",
+    "subtitle": "We schedule directly rather than through an automated form. Call us or compose a ready-to-send inquiry for email or Instagram DM.",
+    "phoneLabel": "Phone",
+    "instagramLabel": "Instagram DM",
+    "emailLabel": "Email",
+    "locationLabel": "Area",
+    "locationValue": "Zielona Góra & surroundings",
+    "composerTitle": "Compose your inquiry",
+    "composerNote": "This builds a ready-to-send message — it opens your email app or copies the text for Instagram DM.",
+    "serviceLabel": "Select service",
+    "serviceOptions": {
+      "deep": "Complete interior detailing (from 250 zł)",
+      "dry": "Dry interior refresh (150 zł)",
+      "unsure": "Not sure — help me choose"
+    },
+    "carLabel": "Car model (optional)",
+    "carPlaceholder": "e.g. Audi A4, BMW 3 Series...",
+    "cityLabel": "Location (optional)",
+    "cityPlaceholder": "e.g. Zielona Góra, Nowa Sól...",
+    "dateLabel": "Preferred date (optional)",
+    "notesLabel": "Notes / interior condition (optional)",
+    "notesPlaceholder": "e.g. light seats, coffee stains, pet hair...",
+    "sendEmail": "Open in email",
+    "copyInstagram": "Copy & open Instagram",
+    "copiedConfirm": "Message copied — paste it into an Instagram DM.",
+    "emailSubject": "Interior detailing inquiry — da.detailing",
+    "messageTemplate": {
+      "greeting": "Hi DA Detailing! I would like to ask about availability.",
+      "service": "Service",
+      "car": "Car",
+      "city": "Location",
+      "date": "Preferred date",
+      "notes": "Notes"
     }
   },
   "footer": {
-    "services": "Services",
-    "company": "Company",
-    "account": "Account",
-    "about": "About",
-    "locations": "Locations",
-    "joinTeam": "Join our team",
-    "businessClients": "Business Clients",
-    "support": "Support",
-    "login": "Login",
-    "signUp": "Sign up",
-    "membership": "Membership",
-    "pricing": "Pricing",
+    "navHeading": "Navigation",
+    "servicesHeading": "Services",
+    "contactHeading": "Contact",
     "rights": "All rights reserved.",
-    "location": "Zielona Góra, Poland",
-    "phone": "+48 579 254 800",
-    "email": "da.detailing.zg@gmail.com"
+    "location": "Zielona Góra, Poland"
+  },
+  "cursor": {
+    "view": "VIEW",
+    "drag": "DRAG",
+    "call": "CALL"
   },
   "language": {
-    "label": "Language",
-    "en": "English",
-    "pl": "Polski",
-    "ua": "Українська"
+    "label": "Language"
   }
 }

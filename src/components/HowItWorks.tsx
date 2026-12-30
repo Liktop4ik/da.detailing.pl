@@ -1,63 +1,88 @@
-import { CalendarCheck, Truck, Star } from 'lucide-react';
+import { useRef } from 'react';
+import { motion, useScroll, useTransform } from 'framer-motion';
 import { useTranslation } from '@/i18n/TranslationContext';
+import en from '@/i18n/locales/en.json';
+import pl from '@/i18n/locales/pl.json';
+import ua from '@/i18n/locales/ua.json';
+
+const DICTS = { pl, en, ua };
 
 export default function HowItWorks() {
-  const { t } = useTranslation();
+  const { t, locale } = useTranslation();
+  const steps = Object.values(DICTS[locale].process.steps);
+  const trackRef = useRef<HTMLDivElement>(null);
 
-  const steps = [
-    {
-      icon: CalendarCheck,
-      step: t('howItWorks.step1'),
-      title: t('howItWorks.step1Title'),
-      blurb: t('howItWorks.step1Blurb'),
-    },
-    {
-      icon: Truck,
-      step: t('howItWorks.step2'),
-      title: t('howItWorks.step2Title'),
-      blurb: t('howItWorks.step2Blurb'),
-    },
-    {
-      icon: Star,
-      step: t('howItWorks.step3'),
-      title: t('howItWorks.step3Title'),
-      blurb: t('howItWorks.step3Blurb'),
-    },
-  ];
+  const { scrollYProgress } = useScroll({
+    target: trackRef,
+    offset: ['start 75%', 'end 60%'],
+  });
+
+  const lineScale = useTransform(scrollYProgress, [0, 1], [0, 1]);
 
   return (
-    <section className="relative py-20 md:py-28">
+    <section
+      id="process"
+      className="relative scroll-mt-20 border-t border-white/[0.06] bg-obsidian-950 py-24 md:py-32"
+    >
       <div className="container-x">
-        <div className="reveal mx-auto max-w-2xl text-center">
-          <p className="eyebrow">{t('howItWorks.eyebrow')}</p>
-          <h2 className="section-title mt-3">{t('howItWorks.title')}</h2>
+        <div className="max-w-2xl">
+          <span className="section-eyebrow">{t('process.eyebrow')}</span>
+          <h2 className="display-h2 mt-4">{t('process.title')}</h2>
         </div>
 
-        <div className="relative mt-16 grid gap-10 md:grid-cols-3">
-          {/* connector line */}
-          <div className="absolute left-0 right-0 top-8 hidden h-px bg-gradient-to-r from-transparent via-brand-500/40 to-transparent md:block" />
+        <div ref={trackRef} className="relative mt-16 pl-10 sm:pl-14 md:pl-0">
+          {/* Progressive vertical rail on mobile, horizontal/vertical timeline on desktop */}
+          <div className="absolute bottom-2 left-3 top-2 w-px bg-white/10 md:left-1/2 md:-translate-x-1/2" />
+          <motion.div
+            style={{ scaleY: lineScale, transformOrigin: 'top' }}
+            className="absolute bottom-2 left-3 top-2 w-px bg-amber-gradient md:left-1/2 md:-translate-x-1/2"
+          />
 
-          {steps.map((s, i) => (
-            <div
-              key={s.step}
-              className="reveal relative text-center"
-              style={{ transitionDelay: `${i * 100}ms` }}
-            >
-              <div className="relative mx-auto grid h-16 w-16 place-items-center rounded-2xl bg-ink-800 ring-1 ring-brand-400/30">
-                <s.icon className="h-7 w-7 text-brand-300" />
-                <span className="absolute -right-2 -top-2 grid h-7 w-7 place-items-center rounded-full bg-brand-500 text-xs font-bold text-white shadow-glow">
-                  {i + 1}
-                </span>
-              </div>
-              <p className="mt-5 text-xs font-semibold uppercase tracking-[0.2em] text-brand-300">
-                {s.step}
-              </p>
-              <h3 className="mt-2 font-display text-xl font-bold text-white">{s.title}</h3>
-              <p className="mx-auto mt-3 max-w-xs text-sm leading-relaxed text-slate-400">
-                {s.blurb}
-              </p>
-            </div>
-          ))}
+          <div className="space-y-12 md:space-y-20">
+            {steps.map((step, idx) => {
+              const isEven = idx % 2 === 0;
+              return (
+                <motion.div
+                  key={step.index}
+                  initial={{ opacity: 0, y: 24 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true, amount: 0.4 }}
+                  transition={{ duration: 0.65, ease: [0.22, 1, 0.36, 1] }}
+                  className="relative grid md:grid-cols-2 md:gap-16"
+                >
+                  {/* Node indicator */}
+                  <span
+                    className="absolute -left-[34px] top-2 grid h-5 w-5 place-items-center rounded-full border border-amberx-400 bg-obsidian-950 sm:-left-[50px] md:left-1/2 md:-translate-x-1/2"
+                    aria-hidden="true"
+                  >
+                    <span className="h-2 w-2 rounded-full bg-amberx-400" />
+                  </span>
+
+                  <div
+                    className={
+                      isEven
+                        ? 'md:col-start-1 md:pr-10 md:text-right'
+                        : 'md:col-start-2 md:pl-10 md:text-left'
+                    }
+                  >
+                    <span className="font-mono text-xs font-medium tracking-[0.22em] text-amberx-400">
+                      {step.index}
+                    </span>
+                    <h3 className="mt-2 font-display text-xl font-semibold tracking-[-0.02em] text-ivory sm:text-2xl">
+                      {step.title}
+                    </h3>
+                    <p
+                      className={`mt-3 text-sm leading-7 text-silver-300 sm:text-base ${
+                        isEven ? 'md:ml-auto md:max-w-md' : 'md:max-w-md'
+                      }`}
+                    >
+                      {step.body}
+                    </p>
+                  </div>
+                </motion.div>
+              );
+            })}
+          </div>
         </div>
       </div>
     </section>

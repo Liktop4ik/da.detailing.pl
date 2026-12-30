@@ -1,223 +1,258 @@
 {
   "brand": {
     "name": "da.detailing",
-    "tagline": "Mobilny serwis detailingowy, który przyjeżdża do Ciebie. Sprawdzeni i ubezpieczeni specjaliści u Twoich drzwi w zaledwie 90 minut."
+    "tagline": "Mobilny detailing wnętrza samochodu w Zielonej Górze i okolicach. Pranie ekstrakcyjne oraz odświeżenie kabiny z dojazdem pod Twój adres."
   },
   "nav": {
-    "pricing": "Cennik",
-    "membership": "Członkostwo",
-    "repairs": "Naprawy",
-    "about": "O nas",
-    "locations": "Lokalizacje",
-    "support": "Pomoc",
-    "login": "Logowanie",
-    "bookNow": "Rezerwuj"
+    "services": "Usługi",
+    "compare": "Porównanie",
+    "gallery": "Realizacje",
+    "process": "Proces",
+    "locations": "Strefa",
+    "faq": "FAQ",
+    "contact": "Kontakt",
+    "bookNow": "Umów termin",
+    "menu": "Menu",
+    "close": "Zamknij"
   },
   "hero": {
-    "badge": "Dostępne w zaledwie 90 minut",
-    "title": "Detailing",
-    "titleAccent": "który przyjeżdża do Ciebie",
-    "subtitle": "Profesjonalne mycie i detailing ręczne w domu lub biurze. Sprawdzeni, ubezpieczeni detailerzy przyjeżdżają w pełni wyposażeni — Ty wybierasz czas i miejsce.",
-    "viewPricing": "Zobacz cennik",
-    "bookingNotice": "Rezerwacje można złożyć telefonicznie",
-    "orInstagram": "lub przez Instagram:",
-    "insured": "Ubezpieczeni i sprawdzeni detailerzy",
-    "waterless": "Dostępna opcja bezwodna",
-    "detailers": "Ponad 150 detailerów w trasie"
+    "eyebrow": "Zielona Góra · Mobilny detailing wnętrza",
+    "titleLine1": "Wnętrze",
+    "titleLine2": "w nowym",
+    "titleAccent": "świetle.",
+    "subtitle": "Kompleksowy detailing z praniem ekstrakcyjnym i szybkie odświeżenie kabiny na sucho — z dojazdem pod dom lub biuro w Zielonej Górze i okolicy.",
+    "ctaPrimary": "Umów wizytę",
+    "ctaSecondary": "Poznaj usługi",
+    "scroll": "Przewiń",
+    "metaLeft": "Pranie od 250 zł · Na sucho 150 zł",
+    "metaRight": "Dojazd: ZG · Nowa Sól · Sulechów · Świebodzin"
+  },
+  "marquee": {
+    "items": [
+      "Mobilny detailing wnętrza",
+      "Pranie ekstrakcyjne od 250 zł",
+      "Odświeżenie na sucho 150 zł",
+      "Zielona Góra",
+      "Nowa Sól",
+      "Sulechów",
+      "Świebodzin"
+    ]
+  },
+  "services": {
+    "eyebrow": "Oferta",
+    "title": "Dwie konkretne usługi. Maksymalna dbałość o kabinę.",
+    "subtitle": "Skupiamy się wyłącznie na wnętrzu — od szybkiego odświeżenia po głębokie pranie ekstrakcyjne tapicerki i zabezpieczenie plastików.",
+    "from": "od",
+    "priceUnit": "zł",
+    "includesLabel": "Zakres usługi",
+    "ctaSelect": "Zapytaj o ten pakiet",
+    "ctaCall": "Zadzwoń teraz",
+    "items": {
+      "deep": {
+        "tag": "Pełna regeneracja wnętrza",
+        "name": "Kompleksowy detailing wnętrza (z praniem)",
+        "description": "Pełne, dogłębne czyszczenie całego wnętrza pojazdu wraz z praniem ekstrakcyjnym foteli, kanapy oraz dywaników, czyszczeniem i zabezpieczeniem plastików (dressing) oraz myciem szyb.",
+        "priceNote": "Cena zależy od stopnia zabrudzenia pojazdu.",
+        "includes": [
+          "Pranie ekstrakcyjne foteli, kanapy i dywaników",
+          "Dogłębne czyszczenie całego wnętrza pojazdu",
+          "Czyszczenie i zabezpieczenie plastików (dressing)",
+          "Mycie szyb od wewnątrz bez smug"
+        ]
+      },
+      "dry": {
+        "tag": "Szybkie odświeżenie kabiny",
+        "name": "Odświeżenie wnętrza (na sucho)",
+        "description": "Dokładne odkurzanie całego wnętrza i bagażnika na sucho (bez użycia odkurzacza piorącego), czyszczenie kokpitu i elementów plastikowych oraz mycie szyb od wewnątrz.",
+        "priceNote": "Stała cena bazowa dla standardowego wnętrza.",
+        "includes": [
+          "Dokładne odkurzanie wnętrza i bagażnika na sucho",
+          "Bez użycia odkurzacza piorącego",
+          "Czyszczenie kokpitu i elementów plastikowych",
+          "Mycie szyb od wewnątrz"
+        ]
+      }
+    }
+  },
+  "beforeAfter": {
+    "eyebrow": "Porównanie",
+    "title": "Poczuj różnicę jednym ruchem.",
+    "subtitle": "Przesuń suwak, aby zobaczyć działanie interaktywnego porównania. Poniżej prezentujemy poglądową wizualizację — miejsce na Twoje rzeczywiste zdjęcia przed i po z naszych realizacji.",
+    "disclaimer": "Wizualizacja poglądowa — nie przedstawia konkretnej realizacji klienta",
+    "beforeLabel": "Przed",
+    "afterLabel": "Po",
+    "dragHint": "Przeciągnij suwak w lewo lub w prawo",
+    "captionLeft": "Wnętrze przed czyszczeniem (wizualizacja)",
+    "captionRight": "Efekt świeżej, matowej skóry i czystej wykładziny (wizualizacja)"
+  },
+  "why": {
+    "eyebrow": "Dlaczego my",
+    "title": "Detailing zaprojektowany wokół wygody i detalu.",
+    "items": {
+      "mobile": {
+        "index": "01",
+        "title": "Dojazd pod Twój adres",
+        "body": "Obsługujemy Zieloną Górę oraz okolice — Nową Sól, Sulechów i Świebodzin. Oszczędzasz czas na dojazd i zostawianie auta w warsztacie."
+      },
+      "interior": {
+        "index": "02",
+        "title": "Pełny fokus na wnętrze",
+        "body": "Zamiast dziesięciu przypadkowych pakietów oferujemy dwie dopracowane usługi: głębokie pranie ekstrakcyjne oraz precyzyjne odświeżenie na sucho."
+      },
+      "pricing": {
+        "index": "03",
+        "title": "Przejrzyste zasady i bezpośredni kontakt",
+        "body": "Odświeżenie na sucho kosztuje 150 zł, a kompleksowy detailing z praniem zaczyna się od 250 zł w zależności od stopnia zabrudzenia. Umawiasz się bezpośrednio przez telefon lub Instagram."
+      }
+    }
+  },
+  "gallery": {
+    "eyebrow": "Nasze realizacje",
+    "title": "Zobacz efekty naszej pracy.",
+    "subtitle": "Autentyczne zdjęcia wnętrz po naszej pracy — czysta tapicerka, odświeżone plastiki i wyczyszczona wykładzina.",
+    "openPhoto": "Powiększ zdjęcie",
+    "closeLightbox": "Zamknij podgląd",
+    "prevPhoto": "Poprzednie zdjęcie",
+    "nextPhoto": "Następne zdjęcie",
+    "slotLabel": "Miejsce na kolejne zdjęcie",
+    "slotHint": "Kolejne realizacje publikujemy na bieżąco na Instagramie.",
+    "slotCta": "Zobacz @da.detailing.zg",
+    "items": {
+      "leather": {
+        "alt": "Czyste wnętrze samochodu z jasną skórzaną tapicerką i ciemną wykładziną",
+        "caption": "Jasna skóra i wyczyszczona wykładzina"
+      },
+      "carpet": {
+        "alt": "Wyczyszczona wykładzina samochodowa w okolicach pedałów",
+        "caption": "Odświeżona wykładzina po czyszczeniu"
+      },
+      "cockpit": {
+        "alt": "Czysty kokpit samochodu z widokiem na kierownicę i zegary",
+        "caption": "Kierownica i detale kokpitu"
+      },
+      "console": {
+        "alt": "Odświeżona konsola środkowa samochodu z wykończeniem aluminiowym",
+        "caption": "Konsola środkowa i przyciski"
+      },
+      "mat": {
+        "alt": "Wyczyszczona przestrzeń na nogi z matą ochronną na dywaniku",
+        "caption": "Czysty dywanik z matą ochronną"
+      }
+    }
+  },
+  "process": {
+    "eyebrow": "Jak to działa",
+    "title": "Cztery proste kroki do czystego wnętrza.",
+    "steps": {
+      "s1": {
+        "index": "01",
+        "title": "Skontaktuj się z nami",
+        "body": "Zadzwoń pod +48 579 254 800, napisz na Instagram @da.detailing.zg lub wyślij wiadomość e-mail z krótkim opisem auta."
+      },
+      "s2": {
+        "index": "02",
+        "title": "Wybierz usługę",
+        "body": "Wspólnie dobierzemy odświeżenie na sucho (150 zł) lub kompleksowy detailing z praniem ekstrakcyjnym (od 250 zł)."
+      },
+      "s3": {
+        "index": "03",
+        "title": "Zajmujemy się Twoim autem",
+        "body": "Przyjeżdżamy w umówione miejsce i dokładnie czyścimy każdy element wnętrza — od foteli i wykładziny po plastiki i szyby."
+      },
+      "s4": {
+        "index": "04",
+        "title": "Ciesz się świeżym wnętrzem",
+        "body": "Wsiadasz do czystej, zadbanej i pachnącej kabiny gotowej do codziennej jazdy."
+      }
+    }
   },
   "locations": {
     "eyebrow": "Obsługiwane obszary",
-    "mapNote": "Również dojeżdżamy w okolice Zielonej Góry."
-  },
-  "why": {
-    "eyebrow": "Dlaczego da.detailing",
-    "title": "Stworzone dla Twojego czasu, Twojego auta, Twojego zaufania",
-    "convenience": {
-      "title": "Wygoda",
-      "blurb": "Umyj lub wyczyść auto w domu. Zarezerwuj na dziś lub zaplanuj z wyprzedzeniem."
-    },
-    "quality": {
-      "title": "Jakość",
-      "blurb": "Doświadcz wyjątkowej obsługi od naszej największej sieci ekspertów i ubezpieczonych detailerów."
-    },
-    "trust": {
-      "title": "Zaufanie",
-      "blurb": "Ciesz się spokojem dzięki naszej polityce 100% satysfakcji i dedykowanemu zespołowi wsparcia."
-    }
-  },
-  "services": {
-    "eyebrow": "Usługi",
-    "title": "Usługi dopasowane do Twojego stylu życia",
-    "detail": "Detailing",
-    "packageDetails": "Szczegóły pakietu",
-    "bookNow": "Rezerwuj",
-    "from": "od",
-    "forMembers": "dla członków",
-    "footnote": "*Cena może się różnić w zależności od rynku. Ceny dla członków wymagają aktywnego członkostwa.",
-    "items": {
-      "goldWash": {
-        "name": "Gold Wash",
-        "tagline": "Podstawowe mycie zewnętrzne i wewnętrzne do regularnej pielęgnacji.",
-        "cadence": "Co tydzień lub co 200 mil."
-      },
-      "expressDetail": {
-        "name": "Express Detail",
-        "tagline": "Kompleksowe mycie i woskowanie dla efektu, który przyciąga wzrok.",
-        "cadence": "Co miesiąc lub co 500 mil."
-      },
-      "interiorDetail": {
-        "name": "Interior Detail",
-        "tagline": "Dokładny detailing dla zaawansowanej ochrony i komfortu wnętrza.",
-        "cadence": "Co 2 miesiące lub w razie potrzeby."
-      },
-      "deluxeDetail": {
-        "name": "Deluxe Detail",
-        "tagline": "Podstawowy detailing chroniący i utrzymujący połysk Twojego auta.",
-        "cadence": "Co 3 miesiące lub co 1500 mil."
-      },
-      "signatureDetail": {
-        "name": "Signature Detail",
-        "tagline": "Zaawansowany detailing dla efektu jak z salonu i doskonałej ochrony.",
-        "cadence": "Co 6 miesięcy lub co 5000 mil."
-      },
-      "diamondCeramic": {
-        "name": "Diamond Ceramic",
-        "tagline": "Popraw i chroń lakier głębokim, trwałym połyskiem do 3 lat.",
-        "cadence": "Raz w roku.",
-        "note": "Efekty hydrofobowe mogą blaknąć; regularne, prawidłowe mycie ręczne pomaga zachować wykończenie i zapobiega zarysowaniom."
-      },
-      "rimRefinish": {
-        "name": "Rim Refinish",
-        "tagline": "Napraw rysy, otarcia i uszkodzenia od krawężników — felgi jak nowe.",
-        "cadence": "W razie potrzeby.",
-        "note": "Usługa ma na celu jedynie naprawę uszkodzeń kosmetycznych i nie jest odpowiednia do naprawy uszkodzeń konstrukcyjnych felgi."
-      },
-      "ceramicWindows": {
-        "name": "Ceramic Windows",
-        "tagline": "Utrzymuj szyby nieskazitelne, chronione przed UV i lśniące przez lata.",
-        "cadence": "Co 1–3 lata.",
-        "note": "Efekty hydrofobowe mogą blaknąć; regularne, prawidłowe mycie ręczne pomaga zachować wykończenie i zapobiega zarysowaniom."
-      },
-      "ceramicWheels": {
-        "name": "Ceramic Wheels",
-        "tagline": "Utrzymuj felgi i koła lśniące, odporne na kurz i wolne od zarysowań przez lata.",
-        "cadence": "Co 1–3 lata.",
-        "note": "Efekty hydrofobowe mogą blaknąć; regularne, prawidłowe mycie ręczne pomaga zachować wykończenie i zapobiega zarysowaniom."
-      },
-      "titaniumGloss": {
-        "name": "Titanium Gloss",
-        "tagline": "Przywróć lakierowi auta bez skazy, połyskliwe i trwale chronione wykończenie.",
-        "cadence": "Co 1–3 lata.",
-        "note": "Wyniki mogą się różnić i nie wszystkie wady można usunąć ze względu na ich głębokość lub stan lakieru pojazdu."
-      }
-    }
-  },
-  "membership": {
-    "eyebrow": "Członkostwo",
-    "title": "Myj więcej. Płać mniej.",
-    "subtitle": "Dołącz do członkostwa da.detailing i zablokuj ceny dla członków na każdej usłudze, a także rezerwację priorytetową i dedykowane wsparcie.",
-    "becomeMember": "Zostań członkiem",
-    "comparePricing": "Porównaj ceny",
-    "price": "39 zł",
-    "pricePeriod": "/miesiąc, anulowanie po 12 miesiącach",
-    "perks": {
-      "discount": "Do 35% zniżki na każdą rezerwację",
-      "priority": "Rezerwacja priorytetowa — rezerwuj przed innymi",
-      "packages": "Ekskluzywne pakiety tylko dla członków",
-      "support": "Dedykowana linia wsparcia",
-      "billing": "Elastyczne rozliczenia miesięczne lub roczne"
-    },
-    "terms": "Minimalny okres 12 miesięcy. 59 zł opłaty za wcześniejsze rozwiązanie. Opłata członkowska nie podlega zwrotowi."
-  },
-  "testimonials": {
-    "john": {
-      "quote": "Wszystko zrobiono bez wody, ręcznie polerowane i detailowane. Nie wierzę, jak wygodne to było — zapach nowego auta!",
-      "name": "John",
-      "location": "Zielona Góra"
-    },
-    "josh": {
-      "quote": "Zdecydowanie polecam da.detailing każdemu, kto szuka wygodnej i najwyższej jakości usługi czyszczenia auta. Na pewno zostanę stałym klientem.",
-      "name": "Josh",
-      "location": "Nowa Sól"
-    }
-  },
-  "howItWorks": {
-    "eyebrow": "Jak to działa",
-    "title": "Jak działa da.detailing?",
-    "step1": "Krok 1",
-    "step1Title": "Zarezerwuj wizytę",
-    "step1Blurb": "Powiedz nam kiedy i gdzie. Będziemy na miejscu w ciągu 90 minut.",
-    "step2": "Krok 2",
-    "step2Title": "Przyjeżdżamy do Ciebie",
-    "step2Blurb": "Przypisany detailer przyjedzie w pełni wyposażony, aby wykonać usługę w wybranym miejscu.",
-    "step3": "Krok 3",
-    "step3Title": "Oceń detailera",
-    "step3Blurb": "Płacisz dopiero po usłudze. Daj nam znać, jak poszło i oceń detailera."
-  },
-  "cta": {
-    "badge": "Zapach nowego auta, gwarantowany",
-    "title": "Pozwól nam pomóc Ci odzyskać zapach nowego auta już dziś",
-    "subtitle": "Zapisz się, a przyślemy w pełni wyposażonego detailera na Twoją lokalizację w zaledwie 90 minut.",
-    "bookNow": "Rezerwuj",
-    "callNow": "Zadzwoń: +48 579 254 800",
-    "viewMembership": "Zobacz członkostwo"
+    "title": "Zielona Góra i okolice.",
+    "subtitle": "Dojeżdżamy do klientów na terenie miasta oraz pobliskich miejscowości. Jeśli jesteś spoza listy — zadzwoń i zapytaj o termin.",
+    "note": "Również dojeżdżamy w okolice Zielonej Góry.",
+    "mapTitle": "Mapa obszaru obsługi — Zielona Góra"
   },
   "faq": {
-    "eyebrow": "Pomoc",
-    "title": "Najczęściej zadawane pytania",
+    "eyebrow": "Pytania",
+    "title": "Najczęściej zadawane pytania.",
     "items": {
       "q1": {
-        "question": "Jaka jest różnica między da.detailing a lokalnymi myjniami?",
-        "answer": "Wybór da.detailing to niespotykana wygoda — wyobraź sobie profesjonalistę, który przyjeżdża bezpośrednio do Twojego domu lub biura, aby umyć auto. Nasi specjaliści to nie byle jacy detailerzy; zostali dokładnie sprawdzeni, demonstrując swoje wyjątkowe umiejętności osobiście przed dołączeniem do platformy. W pełni wyposażeni i ubezpieczeni, są gotowi dostarczyć usługę najwyższej jakości, gdziekolwiek jesteś."
+        "question": "Jakie usługi dokładnie oferujecie?",
+        "answer": "Specjalizujemy się w detailingu wnętrza samochodu i oferujemy dwa pakiety: kompleksowy detailing wnętrza z praniem ekstrakcyjnym (od 250 zł, zależnie od stopnia zabrudzenia) oraz odświeżenie wnętrza na sucho bez odkurzacza piorącego (150 zł)."
       },
       "q2": {
-        "question": "Czy muszę mieć jakieś sprzęt?",
-        "answer": "Nie! Nasi detailerzy przyjeżdżają w pełni przygotowani ze wszystkimi niezbędnymi materiałami, w tym generatorem prądu i źródłem wody."
+        "question": "Od czego zależy ostateczna cena prania wnętrza?",
+        "answer": "W przypadku pakietu kompleksowego z praniem ekstrakcyjnym cena zaczyna się od 250 zł i zależy od stopnia zabrudzenia tapicerki, wykładziny oraz ogólnego stanu wnętrza. Wycenę potwierdzamy indywidualnie podczas kontaktu."
       },
       "q3": {
-        "question": "Czy możecie umyć auto w dowolnym miejscu?",
-        "answer": "Aby zapewnić najlepszą usługę, auto powinno stać w łatwo dostępnym miejscu. Należy pamiętać, że nie obsługujemy aut na publicznych parkingach (np. sklepach, galeriach). Odpowiednie miejsca to: zewnętrzne miejsce parkingowe z dużą przestrzenią, kryty garaż lub parking z autoryzacją obsługi lub podjazd domu. W przypadku usług na parkingach krytycznych podaj niezbędne dane dostępowe (np. kody bramy) przy rezerwacji."
+        "question": "Gdzie dojeżdżacie?",
+        "answer": "Działamy mobilnie w Zielonej Górze oraz w okolicznych miejscowościach, takich jak Nowa Sól, Sulechów i Świebodzin. Inną lokalizację najlepiej potwierdzić telefonicznie."
       },
       "q4": {
-        "question": "Jak płacę za usługę?",
-        "answer": "da.detailing działa bezgotówkowo dla Twojej wygody i bezpieczeństwa. Płatności można łatwo dokonać przez naszą aplikację lub stronę, używając karty debetowej lub kredytowej. Nasza platforma jest bezpieczna i przyjazna w obsłudze, zapewniając płynny proces transakcji."
+        "question": "Jak najlepiej zarezerwować termin?",
+        "answer": "Rezerwacje przyjmujemy bezpośrednio — telefonicznie pod numerem +48 579 254 800, przez wiadomość prywatną na Instagramie (@da.detailing.zg) lub mailowo na da.detailing.zg@gmail.com."
       },
       "q5": {
-        "question": "Jak uzyskacie dostęp do auta?",
-        "answer": "Po przyjeździe detailer skontaktuje się z Tobą, aby uzgodnić dostęp do pojazdu. Możesz spotkać się z detailerem osobiście lub podać szczegółowe instrukcje dostępu przy rezerwacji usługi."
+        "question": "Czym różni się odświeżenie na sucho od kompleksowego detailingu?",
+        "answer": "Odświeżenie na sucho (150 zł) obejmuje dokładne odkurzanie kabiny i bagażnika bez prania ekstrakcyjnego, czyszczenie kokpitu i plastików oraz mycie szyb od wewnątrz. Kompleksowy detailing (od 250 zł) dodaje pranie ekstrakcyjne foteli, kanapy i dywaników oraz zabezpieczenie plastików dressingiem."
       },
       "q6": {
-        "question": "A co jeśli mam więcej niż jedno auto?",
-        "answer": "Łatwo zarządzaj wieloma pojazdami! Wystarczy użyć funkcji wielu aut w naszej aplikacji lub na stronie, aby zaplanować usługi dla wszystkich pojazdów, zapewniając, że ten sam detailer zajmie się każdym z nich."
-      },
-      "q7": {
-        "question": "Nie wiem, czego potrzebuję ja/moje auto: czy jest z kimś, z kim mogę porozmawiać?",
-        "answer": "Nasz dedykowany zespół wsparcia klienta pomoże Ci wybrać idealny pakiet dla potrzeb Twojego auta. Skontaktuj się pod +48 579 254 800 lub napisz na da.detailing.zg@gmail.com, aby uzyskać spersonalizowaną poradę i wsparcie."
+        "question": "Nie wiem, który pakiet wybrać — czy mogę zapytać?",
+        "answer": "Tak. Wystarczy zadzwonić lub wysłać kilka zdjęć wnętrza w wiadomości na Instagramie — doradzimy odpowiednią usługę i wstępnie oszacujemy koszt."
       }
+    }
+  },
+  "contact": {
+    "eyebrow": "Kontakt i rezerwacja",
+    "title": "Gotowy na świeże wnętrze?",
+    "subtitle": "Nie korzystamy z automatycznego systemu zapisów — termin i wycenę ustalamy bezpośrednio. Zadzwoń lub przygotuj gotową wiadomość do wysłania mailem lub przez Instagram DM.",
+    "phoneLabel": "Telefon",
+    "instagramLabel": "Instagram DM",
+    "emailLabel": "E-mail",
+    "locationLabel": "Obszar",
+    "locationValue": "Zielona Góra i okolice",
+    "composerTitle": "Przygotuj zapytanie o termin",
+    "composerNote": "To narzędzie tworzy gotową treść wiadomości — po kliknięciu otworzy Twoją pocztę lub skopiuje tekst do wklejenia na Instagramie.",
+    "serviceLabel": "Wybierz usługę",
+    "serviceOptions": {
+      "deep": "Kompleksowy detailing wnętrza (od 250 zł)",
+      "dry": "Odświeżenie wnętrza na sucho (150 zł)",
+      "unsure": "Nie wiem — pomóż dobrać"
+    },
+    "carLabel": "Model auta (opcjonalnie)",
+    "carPlaceholder": "np. Audi A4, BMW serii 3...",
+    "cityLabel": "Lokalizacja (opcjonalnie)",
+    "cityPlaceholder": "np. Zielona Góra, Nowa Sól...",
+    "dateLabel": "Preferowany termin (opcjonalnie)",
+    "notesLabel": "Krótki opis / stan wnętrza (opcjonalnie)",
+    "notesPlaceholder": "np. jasna tapicerka, plamy po kawie, sierść...",
+    "sendEmail": "Wyślij przez e-mail",
+    "copyInstagram": "Kopiuj i otwórz Instagram",
+    "copiedConfirm": "Treść wiadomości skopiowana — wklej ją w DM na Instagramie.",
+    "emailSubject": "Zapytanie o detailing wnętrza — da.detailing",
+    "messageTemplate": {
+      "greeting": "Cześć DA Detailing! Chciałbym zapytać o termin.",
+      "service": "Usługa",
+      "car": "Auto",
+      "city": "Lokalizacja",
+      "date": "Preferowany termin",
+      "notes": "Uwagi"
     }
   },
   "footer": {
-    "services": "Usługi",
-    "company": "Firma",
-    "account": "Konto",
-    "about": "O nas",
-    "locations": "Lokalizacje",
-    "joinTeam": "Dołącz do zespołu",
-    "businessClients": "Klienci biznesowi",
-    "support": "Pomoc",
-    "login": "Logowanie",
-    "signUp": "Rejestracja",
-    "membership": "Członkostwo",
-    "pricing": "Cennik",
+    "navHeading": "Nawigacja",
+    "servicesHeading": "Usługi",
+    "contactHeading": "Kontakt",
     "rights": "Wszelkie prawa zastrzeżone.",
-    "location": "Zielona Góra, Polska",
-    "phone": "+48 579 254 800",
-    "email": "da.detailing.zg@gmail.com"
+    "location": "Zielona Góra, Polska"
+  },
+  "cursor": {
+    "view": "ZOBACZ",
+    "drag": "PRZESUŃ",
+    "call": "ZADZWOŃ"
   },
   "language": {
-    "label": "Język",
-    "en": "Angielski",
-    "pl": "Polski",
-    "ua": "Ukraiński"
+    "label": "Język"
   }
 }
